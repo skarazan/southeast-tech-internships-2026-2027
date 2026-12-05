@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 05, 2026 at 01:40 AM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 05, 2026 at 03:08 PM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 229 |
+| 💻 [Software Engineering](#-software-engineering) | 228 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 53 |
 | 📊 [Data Science & Analytics](#-data-science--analytics) | 148 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 31 |
-| 🔹 [Other](#-other) | 691 |
+| 🔹 [Other](#-other) | 689 |
 | 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 119 |
 | 🍑 [Roles Open in GA](#-roles-open-in-ga) | 302 |
-| **Total** | **1152** |
+| **Total** | **1149** |
 
 ---
 
@@ -492,10 +492,10 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
-| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
 | **Integration Innovation (i3)** | Software Engineering Intern | Huntsville, AL | F26 | [Apply](https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | today |
 | **T-Mobile** | Software Engineer Intern | Atlanta, GA | F26 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169?utm_source=Simplify&ref=Simplify) | today |
 | **NCR Voyix** | Software Engineer Intern | Atlanta, GA | F26 | [Apply](https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3?utm_source=Simplify&ref=Simplify) | today |
+| **Virtu Financial** | 2027 Internship - Software Engineer 🔒 | Austin, TX, New York | F26 | 🔒 Closed | today |
 | **Sonatype** | Software Engineer Intern | Atlanta, GA | F26 | [Apply](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Jabil** | Software Engineer Intern - Power Electronics | St. Petersburg, FL | F26 | [Apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Vertiv** | Software Engineering Intern - Summer 2027 | Austin, TX | S27 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290087?utm_source=Simplify&ref=Simplify) | 1d ago |
@@ -994,12 +994,12 @@ Use this repo to discover and track **tech internships** across software enginee
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
 | **University Corporation for Atmospheric Research** | Student Intern | Remote in USA, Boulder, CO | F26 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1?utm_source=Simplify&ref=Simplify) | today |
-| **Tanium** | Product Management Intern | Durham, NC, Walnut Creek and 5 more | F26 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8181019?utm_source=Simplify&ref=Simplify) | today |
 | **RaceTrac** | Data Governance Intern | Atlanta, GA | F26 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042?utm_source=Simplify&ref=Simplify) | today |
 | **Parsons** | Data Science Intern | Huntsville, AL | F26 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304?utm_source=Simplify&ref=Simplify) | today |
 | **Draper** | Machine Intelligence Intern | Cambridge, MA, Remote in USA | F26 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212?utm_source=Simplify&ref=Simplify) | today |
 | **Teza Technologies** | Quantitative Research Intern | London, UK, Austin and 3 more | F26 | [Apply](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true&utm_source=Simplify&ref=Simplify) | today |
-| **Ambiq** | Verification Engineer Intern | Austin, TX | F26 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009?utm_source=Simplify&ref=Simplify) | today |
+| **Tanium** | Product Management Intern 🔒 | Durham, NC, Walnut Creek and 5 more | F26 | 🔒 Closed | today |
+| **Ambiq** | Verification Engineer Intern 🔒 | Austin, TX | F26 | 🔒 Closed | today |
 | 🔥 **Anduril** | 2027 Business Operations Intern - Connected Warfare | Costa Mesa, California, United States, Seattle, Washington, United States, Washington, District of Columbia, United States | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5271826007?gh_jid=5271826007) | 1d ago |
 | **Leidos** | Power Delivery Engineering Intern | Durham, NC | F26 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Durham-NC/Power-Delivery-Engineering-Intern_R-00198282) | 1d ago |
 | **S&P Global** | Summer intern, Index Design | Dallas, TX | F26 | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2) | 1d ago |
