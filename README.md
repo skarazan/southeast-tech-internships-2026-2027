@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 06, 2026 at 01:29 AM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 06, 2026 at 03:06 PM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 229 |
+| 💻 [Software Engineering](#-software-engineering) | 231 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 53 |
 | 📊 [Data Science & Analytics](#-data-science--analytics) | 148 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 31 |
 | 🔹 [Other](#-other) | 690 |
 | 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 119 |
-| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 302 |
-| **Total** | **1151** |
+| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 305 |
+| **Total** | **1153** |
 
 ---
 
@@ -46,6 +46,9 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **T-Mobile** | Summer 2027 Software Engineering Intern | Atlanta, Georgia | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169) | today |
+| **T-Mobile** | Summer 2027 Site Reliability Engineering, Supply Chain Technology Internship | Atlanta, Georgia | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering--Supply-Chain-Technology-Internship_REQ384368) | today |
+| **T-Mobile** | Summer 2027 Software Engineering Internship | Atlanta, Georgia | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383974) | today |
 | **T-Mobile** | Software Engineer Intern | Atlanta, GA | F26 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **NCR Voyix** | Software Engineer Intern | Atlanta, GA | F26 | [Apply](https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **RaceTrac** | Data Governance Intern | Atlanta, GA | F26 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042?utm_source=Simplify&ref=Simplify) | 1d ago |
@@ -358,6 +361,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| 🔥 **Pinterest** | Content Enablement Intern 2027 (USA) 🔒 | San Francisco, CA, US, Remote, US | S27 | 🔒 Closed | today |
 | 🔥 **Anduril** | 2027 Business Operations Intern - Connected Warfare | Costa Mesa, California, United States, Seattle, Washington, United States, Washington, District of Columbia, United States | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5271826007?gh_jid=5271826007) | 2d ago |
 | 🔥 **Pinterest** | Solutions Engineer Intern 2027 (USA) 🔒 | San Francisco, CA, US, Remote, US | S27 | 🔒 Closed | 2d ago |
 | 🔥 **Tesla** | Software Engineer Intern - Robotaxi 🔒 | Austin, TX | F26 | 🔒 Closed | 2d ago |
@@ -491,7 +495,10 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
-| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
+| **T-Mobile** | Summer 2027 Software Engineering Intern | Atlanta, Georgia | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169) | today |
+| **T-Mobile** | Summer 2027 Site Reliability Engineering, Supply Chain Technology Internship | Atlanta, Georgia | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering--Supply-Chain-Technology-Internship_REQ384368) | today |
+| **T-Mobile** | Summer 2027 Software Engineering Internship | Atlanta, Georgia | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383974) | today |
+| **Virtu Financial** | 2027 Internship - Software Engineer 🔒 | Austin, TX, New York | F26 | 🔒 Closed | today |
 | **Integration Innovation (i3)** | Software Engineering Intern | Huntsville, AL | F26 | [Apply](https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | 1d ago |
 | **T-Mobile** | Software Engineer Intern | Atlanta, GA | F26 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **NCR Voyix** | Software Engineer Intern | Atlanta, GA | F26 | [Apply](https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3?utm_source=Simplify&ref=Simplify) | 1d ago |
@@ -993,6 +1000,7 @@ Use this repo to discover and track **tech internships** across software enginee
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
 | **Applied Materials** | 2027 Instructional Systems Designer Intern/Co-Op-Bachelor's (Austin, TX) | Austin,TX | F26 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/XMLNAME-2027-Instructional-Systems-Designer-Intern-Co-Op-Bachelor-s--Austin--TX-_R2633963) | today |
+| 🔥 **Pinterest** | Content Enablement Intern 2027 (USA) 🔒 | San Francisco, CA, US, Remote, US | S27 | 🔒 Closed | today |
 | **University Corporation for Atmospheric Research** | Student Intern | Remote in USA, Boulder, CO | F26 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **RaceTrac** | Data Governance Intern | Atlanta, GA | F26 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Parsons** | Data Science Intern | Huntsville, AL | F26 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304?utm_source=Simplify&ref=Simplify) | 1d ago |
