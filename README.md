@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 07, 2026 at 08:39 PM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 08, 2026 at 12:59 PM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 232 |
+| 💻 [Software Engineering](#-software-engineering) | 233 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 53 |
 | 📊 [Data Science & Analytics](#-data-science--analytics) | 148 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 35 |
-| 🔹 [Other](#-other) | 705 |
-| 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 120 |
-| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 304 |
-| **Total** | **1173** |
+| 🔹 [Other](#-other) | 701 |
+| 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 119 |
+| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 305 |
+| **Total** | **1170** |
 
 ---
 
@@ -47,6 +47,7 @@ Use this repo to discover and track **tech internships** across software enginee
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
 | **Renesas Electronics** | Analog Design Intern | Duluth, GA | F26 | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000165841319?utm_source=Simplify&ref=Simplify) | today |
+| **T-Mobile** | Summer 2027 Software Engineering Intern | Atlanta, Georgia | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169) | today |
 | **T-Mobile** | Summer 2027 Site Reliability Engineering, Supply Chain Technology Internship | Atlanta, Georgia | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering--Supply-Chain-Technology-Internship_REQ384368) | 2d ago |
 | **T-Mobile** | Software Engineer Intern | Atlanta, GA | F26 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169?utm_source=Simplify&ref=Simplify) | 3d ago |
 | **NCR Voyix** | Software Engineer Intern | Atlanta, GA | F26 | [Apply](https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3?utm_source=Simplify&ref=Simplify) | 3d ago |
@@ -360,7 +361,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
-| 🔥 **Pinterest** | Software Engineer Intern | Remote in USA | F26 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043&utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **Pinterest** | Software Engineer Intern 🔒 | Remote in USA | F26 | 🔒 Closed | today |
 | 🔥 **Pinterest** | Content Enablement Intern 2027 (USA) 🔒 | San Francisco, CA, US, Remote, US | S27 | 🔒 Closed | 2d ago |
 | 🔥 **Anduril** | 2027 Business Operations Intern - Connected Warfare | Costa Mesa, California, United States, Seattle, Washington, United States, Washington, District of Columbia, United States | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5271826007?gh_jid=5271826007) | 4d ago |
 | 🔥 **Pinterest** | Solutions Engineer Intern 2027 (USA) 🔒 | San Francisco, CA, US, Remote, US | S27 | 🔒 Closed | 4d ago |
@@ -495,10 +496,12 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
-| 🔥 **Pinterest** | Software Engineer Intern | Remote in USA | F26 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043&utm_source=Simplify&ref=Simplify) | today |
 | **Ally Financial** | Technology Intern - Software Engineering | Detroit, MI, Charlotte and 1 more | F26 | [Apply](https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501?utm_source=Simplify&ref=Simplify) | today |
 | **Firefly Aerospace** | Software Engineering Intern | Cedar Park, TX | F26 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491?utm_source=Simplify&ref=Simplify) | today |
-| **Virtu Financial** | 2027 Internship - Software Engineer 🔒 | Austin, TX, New York | F26 | 🔒 Closed | today |
+| **T-Mobile** | Summer 2027 Software Engineering Intern | Atlanta, Georgia | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169) | today |
+| **T-Mobile** | Summer 2027 Software Engineering Internship | Frisco, Texas | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ383602) | today |
+| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
+| 🔥 **Pinterest** | Software Engineer Intern 🔒 | Remote in USA | F26 | 🔒 Closed | today |
 | **T-Mobile** | Summer 2027 Site Reliability Engineering, Supply Chain Technology Internship | Atlanta, Georgia | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering--Supply-Chain-Technology-Internship_REQ384368) | 2d ago |
 | **Integration Innovation (i3)** | Software Engineering Intern | Huntsville, AL | F26 | [Apply](https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | 3d ago |
 | **T-Mobile** | Software Engineer Intern | Atlanta, GA | F26 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169?utm_source=Simplify&ref=Simplify) | 3d ago |
@@ -562,8 +565,8 @@ Use this repo to discover and track **tech internships** across software enginee
 | **Paccar** | Software Developer Intern | Denton, TX | F26 | [Apply](https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Software-Developer-TX-76205-7864/1453615433/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 1mo ago |
 | 🔥 **Amazon** | Software Engineer Intern - Machine Learning/Automated Reasoning | Boston, MA, Seattle and 15 more | F26 | [Apply](https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **Intercontinental Exchange** | Software Engineer Intern - Java | Jacksonville, FL | F26 | [Apply](https://ice.jibeapply.com/jobs/14078?icims=1&utm_source=Simplify&ref=Simplify) | 1mo ago |
-| **Intercontinental Exchange** | Software Engineering Intern | Jacksonville, FL | F26 | [Apply](https://ice.jibeapply.com/jobs/14075?icims=1&utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **Publicis Groupe** | Software Engineer Intern | Irving, TX | F26 | [Apply](https://publicisgroupe.jibeapply.com/jobs/173034?icims=1&utm_source=Simplify&ref=Simplify) | 1mo ago |
+| **Intercontinental Exchange** | Software Engineering Intern 🔒 | Jacksonville, FL | F26 | 🔒 Closed | 1mo ago |
 | 🔥 **NVIDIA** | AI Systems Software Engineer Intern | Austin, TX | F26 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/AI-Systems-Software-Engineering-Intern---Summer-2027_JR2027170?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **CareSource** | Full Stack AI Development Intern | Remote in USA | F26 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Full-Stack-AI-Development-Intern-1_R14181?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **Clean Harbors** | Software & Field Technology Intern IS | Deer Park, TX | F26 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/167672?utm_source=Simplify&ref=Simplify) | 1mo ago |
@@ -1036,11 +1039,11 @@ Use this repo to discover and track **tech internships** across software enginee
 | **Elevance Health** | Behavioral Health Product Management Intern | Atlanta, GA | F26 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Behavioral-Health-Product-Management-Intern--Summer-2027_JR211600-1?utm_source=Simplify&ref=Simplify) | 4d ago |
 | **GlobalFoundries** | Commercial Data & Insights Intern | Austin, TX, Santa Clara and 1 more | F26 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230?utm_source=Simplify&ref=Simplify) | 4d ago |
 | **Environmental Defense Fund** | Flood Resilience Intern | New Orleans, LA, Remote in USA | F26 | [Apply](https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801?utm_source=Simplify&ref=Simplify) | 4d ago |
-| **Dewberry** | GIS Analyst Intern | Tampa, FL | F26 | [Apply](https://careers-dewberry.icims.com/jobs/18352/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | 4d ago |
 | **First Citizens BancShares** | Model Risk/Validation Intern - Model Risk Management/Validation | Raleigh, NC | F26 | [Apply](https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | 4d ago |
 | **CareBridge** | Engineering Intern | Indianapolis, IN, Richmond and 7 more | F26 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2?utm_source=Simplify&ref=Simplify) | 4d ago |
 | **CareBridge** | Engineering Graduate Intern | Indianapolis, IN, Richmond and 7 more | F26 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Graduate-Intern---Summer-2027_JR209082-2?utm_source=Simplify&ref=Simplify) | 4d ago |
 | **Labelbox** | Cyber Security Intern (contract)  🔒 | Remote, United States | F26 | 🔒 Closed | 4d ago |
+| **Dewberry** | GIS Analyst Intern 🔒 | Tampa, FL | F26 | 🔒 Closed | 4d ago |
 | 🔥 **Pinterest** | Product Design Intern (USA) 🔒 | San Francisco, CA, US, Remote, US | S27 | 🔒 Closed | 4d ago |
 | **PrizePicks** | Data Science Internship - Spring 2027 | Atlanta, GA preferred, Remote | Sp27 | [Apply](https://prizepicks.com/position?gh_jid=8209421003) | 5d ago |
 | **Arch Capital Group** | Digital Product Management Intern | Greensboro, NC | F26 | [Apply](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134?utm_source=Simplify&ref=Simplify) | 5d ago |
@@ -1148,11 +1151,10 @@ Use this repo to discover and track **tech internships** across software enginee
 | **Vizient** | Data Management Intern | Irving, TX | F26 | [Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Data-Management_36162R?utm_source=Simplify&ref=Simplify) | 4w ago |
 | **Persona AI** | Humanoid Robotics Software Intern | Houston, TX, Pensacola and 1 more | F26 | [Apply](https://jobs.ashbyhq.com/persona.ai/8a866ae6-613e-4d46-af2d-7dc13eb926bb/application?embed=true&utm_source=Simplify&ref=Simplify) | 4w ago |
 | **Fortrea** | AIML Rapid Development Studio Intern | Remote in USA | F26 | [Apply](https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Durham/AIML-Rapid-Development-Studio-Internship_266655?utm_source=Simplify&ref=Simplify) | 4w ago |
-| **Selective Insurance** | IT Information Management Intern | Charlotte, NC | F26 | [Apply](https://jobs.selective.com/jobs/5689?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | 4w ago |
 | **GlobalFoundries** | Design Verification Engineer Intern | Plano, TX | F26 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Design-Verification-Engineer-Intern--Summer-2027-_JR-2604022?utm_source=Simplify&ref=Simplify) | 4w ago |
 | **Motorola Solutions** | Software System Technologist Intern (Summer 2027 Internship) | Allen, TX (TX139) | S27 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Software-System-Technologist-Intern--Summer-2027-Internship-_R70511) | 4w ago |
-| **GE Healthcare** | LATAM Technical Training Intern | Remote | F26 | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/LATAM-Technical-Training-Intern_R4049054-1) | 4w ago |
 | **S&P Global** | Summer Intern, WSO Private Debt | Dallas, TX | F26 | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Dallas-TX/Summer-Intern--WSO-Private-Debt_332653-1) | 4w ago |
+| **Selective Insurance** | IT Information Management Intern 🔒 | Charlotte, NC | F26 | 🔒 Closed | 4w ago |
 | **Intuitive Surgical** | Financial Analyst Intern | Peachtree Corners, GA | F26 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000146505579) | 4w ago |
 | **Honeywell** | Product Management Intern - MBA | Atlanta, GA | F26 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159658?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **The Federal Reserve System** | Statistics Intern | Atlanta, GA | F26 | [Apply](https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---Statistics-Intern_R-0000033876?utm_source=Simplify&ref=Simplify) | 1mo ago |
@@ -1297,9 +1299,9 @@ Use this repo to discover and track **tech internships** across software enginee
 | **RTX** | Contracts Co-op (Spring/Summer 2027) | US-IL-REMOTE | S27 | [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IL-REMOTE/Contracts-Co-op--Spring-Summer-2027-_01882555) | 1mo ago |
 | **Equifax** | Finance Intern | USA - Georgia - Atlanta - Midtown 30309 | F26 | [Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Atlanta---Midtown-30309/Finance-Intern_J00178808) | 1mo ago |
 | **7-Eleven** | AI Analyst / AI Automation Specialist Intern | Irving, TX | F26 | [Apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/ServiceNow-Intern_R26_6017?utm_source=Simplify&ref=Simplify) | 1mo ago |
-| **Aon** | Actuarial Consulting Industrial Placement Intern - Actuarial Consulting - Pensions | Leeds, UK, Epsom and 7 more | F26 | [Apply](https://jobs.aon.com/jobs/108017?icims=1&utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **RTX** | Talent /Human Resource Co-op (Spring/Summer 2027) | US-NC-REMOTE | S27 | [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-NC-REMOTE/Talent--Human-Resource-Co-op--Spring-Summer-2027-_01880994) | 1mo ago |
 | **Fidelity Investments** | Intern, Investor Center - Tampa, FL | Tampa, FL | F26 | [Apply](https://fmr.wd1.myworkdayjobs.com/targeted/job/Tampa-FL/Intern--Investor-Center---Tampa--FL_2135954-1) | 1mo ago |
+| **Aon** | Actuarial Consulting Industrial Placement Intern - Actuarial Consulting - Pensions 🔒 | Leeds, UK, Epsom and 7 more | F26 | 🔒 Closed | 1mo ago |
 | 🔥 **The Walt Disney Company** | ESPN Production Intern, Charlotte, Spring 2027 | Charlotte, NC, USA | Sp27 | [Apply](https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Charlotte-NC-USA/ESPN-Production-Intern--Charlotte--Spring-2027_10162832) | 1mo ago |
 | **Bosch** | Quality Co-Op Spring 2027 | Fountain Inn, SC | Sp27 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000155071894) | 1mo ago |
 | **ADT** | Product Management & Product Operations Intern | Boca Raton, FL | F26 | [Apply](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022393?utm_source=Simplify&ref=Simplify) | 1mo ago |
