@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 12, 2026 at 12:29 AM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 12, 2026 at 04:52 PM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 231 |
+| 💻 [Software Engineering](#-software-engineering) | 235 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 54 |
 | 📊 [Data Science & Analytics](#-data-science--analytics) | 145 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 35 |
-| 🔹 [Other](#-other) | 719 |
+| 🔹 [Other](#-other) | 720 |
 | 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 123 |
-| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 304 |
-| **Total** | **1184** |
+| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 305 |
+| **Total** | **1189** |
 
 ---
 
@@ -49,6 +49,7 @@ Use this repo to discover and track **tech internships** across software enginee
 | **Genuine Parts Company** | Technology Intern – Cybersecurity - Summer 2027Atlanta, GA\|Full time\| | Atlanta, GA | F26 | [Apply](https://jobs.genpt.com/job/atlanta/technology-intern-cybersecurity-summer-2027/505/104485794464) | today |
 | **T-Mobile** | Software Engineer Intern | Atlanta, GA | F26 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383437?utm_source=Simplify&ref=Simplify) | today |
 | **Elevance Health** | Commercial Product Development Intern | Atlanta, GA | F26 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994?utm_source=Simplify&ref=Simplify) | today |
+| **T-Mobile** | Summer 2027 Site Reliability Engineering Intern | Atlanta, Georgia | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering-Intern_REQ383621) | today |
 | **Hermeus** | Avionics Manufacturing Engineering Intern - Spring 2027 | Atlanta, GA | Sp27 | [Apply](https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246) | 1d ago |
 | **Bosch** | Technical Marketing Intern - NPD - Summer 2027 - Diablo Tools | Atlanta, GA | S27 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166045809) | 3d ago |
 | **Renesas Electronics** | Analog Design Intern | Duluth, GA | F26 | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000165841319?utm_source=Simplify&ref=Simplify) | 4d ago |
@@ -360,6 +361,7 @@ Use this repo to discover and track **tech internships** across software enginee
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
 | 🔥 **Northrop Grumman** | Software Engineer Intern | Melbourne, FL | F26 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952?utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **Pinterest** | Solutions Engineer Intern 2027 (USA) 🔒 | San Francisco, CA, US, Remote, US | S27 | 🔒 Closed | today |
 | 🔥 **Dropbox** | Global Collections Analyst Intern | Remote - Ireland | S27 | [Apply](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) | 1d ago |
 | 🔥 **CrowdStrike** | IT Launch Intern | Austin, TX, Redmond and 3 more | F26 | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046?utm_source=Simplify&ref=Simplify) | 1d ago |
 | 🔥 **Amazon** | ASIC Engineer Intern | Austin, TX, Redmond and 5 more | F26 | [Apply](https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo?utm_source=Simplify&ref=Simplify) | 1d ago |
@@ -497,6 +499,11 @@ Use this repo to discover and track **tech internships** across software enginee
 | **T-Mobile** | Software Engineer Intern | Atlanta, GA | F26 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383437?utm_source=Simplify&ref=Simplify) | today |
 | **T-Mobile** | Fintech Platforms Software Engineer Intern | Frisco, TX | F26 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594?utm_source=Simplify&ref=Simplify) | today |
 | 🔥 **Northrop Grumman** | Software Engineer Intern | Melbourne, FL | F26 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952?utm_source=Simplify&ref=Simplify) | today |
+| **T-Mobile** | Summer 2027 Site Reliability Engineering Intern | Atlanta, Georgia | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering-Intern_REQ383621) | today |
+| **T-Mobile** | Summer 2027 FinTech Platforms Software Engineer Internship | Frisco, Texas | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594) | today |
+| **Cadence Design Systems** | Software Engineering Intern - Circuit Simulation | AUSTIN | F26 | [Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251-1) | today |
+| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
+| 🔥 **Pinterest** | Solutions Engineer Intern 2027 (USA) 🔒 | San Francisco, CA, US, Remote, US | S27 | 🔒 Closed | today |
 | **Motorola Solutions** | Audio Software Engineering Intern | Plantation, FL | F26 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567?utm_source=Simplify&ref=Simplify) | 2d ago |
 | **The American Housing Corporation** | Software Engineering Intern | Austin, TX | F26 | [Apply](https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true&utm_source=Simplify&ref=Simplify) | 3d ago |
 | **Booz Allen** | Systems Engineer Intern | Fort Walton Beach, FL | F26 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0254672?utm_source=Simplify&ref=Simplify) | 3d ago |
@@ -995,6 +1002,8 @@ Use this repo to discover and track **tech internships** across software enginee
 | **Elevance Health** | Commercial Product Development Intern | Atlanta, GA | F26 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994?utm_source=Simplify&ref=Simplify) | today |
 | **Mott MacDonald** | GIS Intern | Charleston, WV | F26 | [Apply](https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
 | **Bristol Myers Squibb** | Data Science Intern - MS/PhD | Boston, MA, Remote in USA and 4 more | F26 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Remote---United-States---US/Data-Science-Intern--MS-PhD--Summer-2027_R1608664?utm_source=Simplify&ref=Simplify) | today |
+| **T-Mobile** | Summer 2027 RF Deployment Internship | Charlotte, North Carolina | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Charlotte-North-Carolina/Summer-2027-RF-Deployment-Internship_REQ385174) | today |
+| **Labelbox** | Cyber Security Intern (contract)  🔒 | Remote, United States | F26 | 🔒 Closed | today |
 | 🔥 **Dropbox** | Global Collections Analyst Intern | Remote - Ireland | S27 | [Apply](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) | 1d ago |
 | **Hermeus** | Avionics Manufacturing Engineering Intern - Spring 2027 | Atlanta, GA | Sp27 | [Apply](https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246) | 1d ago |
 | **BNSF Railway** | Tech Intern | Remote in USA, Fort Worth, TX | F26 | [Apply](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 1d ago |
