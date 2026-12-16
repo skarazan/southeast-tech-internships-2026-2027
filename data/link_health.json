@@ -400,11 +400,11 @@
     "last_checked": "2026-06-09"
   },
   "b3255dcd761b7e6475a116533ee62b69f9a1a4a7afb790e634b80125509d9552": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "last_checked": "2026-12-16"
   },
   "a3443aeec8fdb2a5ab1ad4c64c5cb13be0fefcaf27e7394e7cc862ba0189eeee": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "last_checked": "2026-12-16"
   },
   "c12fc83ad62c3c6bace3f44b4192e299d578d1c3b3c92843ac138866819d6e28": {
@@ -4272,8 +4272,8 @@
     "last_checked": "2026-12-16"
   },
   "97d549b73dd960fca0e2339f49469c6ba68362be6a15a42bbde462b37e874128": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-05-20"
+    "consecutive_failures": 0,
+    "last_checked": "2026-12-16"
   },
   "697cdc52af75a009d2020d030b413fe9d40b8b907a7cd2510dc0b08b240d9199": {
     "consecutive_failures": 0,
@@ -6060,7 +6060,7 @@
     "last_checked": "2026-11-09"
   },
   "aa2cea39415a24a899ade03522fc067bd11cff30455361942e799a8fa6507015": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "last_checked": "2026-12-16"
   },
   "4b64535200ff8741ab3e91be1d4e0efaa60338d207573a90d7003f47d8fe378b": {
@@ -6196,7 +6196,7 @@
     "last_checked": "2026-11-12"
   },
   "2688f9ea6ee17b649b4165b86f1e3cc3ebc0311ceaea43806d0579332e71762a": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "last_checked": "2026-12-16"
   },
   "f4def5842bd81071c1a09e6fc8e7c8ea4aca059d6bc85ed223457e6fbf90c98f": {
@@ -6372,7 +6372,7 @@
     "last_checked": "2026-08-12"
   },
   "c520913bd415d514afa3cc821b53c31276c7e7136af391cf7f56488ad0763018": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "last_checked": "2026-12-16"
   },
   "8d281a67c96c8083e679d4698c7a6c4df424e1ced57b3ac71bdad3c035097728": {
@@ -9184,8 +9184,8 @@
     "last_checked": "2026-11-06"
   },
   "24e8e0a4e9058dd90e6ab9e3684385a24b6b2dce6846b9dd65a3f35d9958bead": {
-    "consecutive_failures": 4,
-    "last_checked": "2026-11-19"
+    "consecutive_failures": 5,
+    "last_checked": "2026-12-16"
   },
   "d02d2c92a01515dd996c39c2f343a18b7ebab9e1bdc1a0fed327e8440cd5ab24": {
     "consecutive_failures": 5,
@@ -9996,7 +9996,7 @@
     "last_checked": "2026-12-16"
   },
   "d8d1283b397c4a9f3489db967f3ad39c4f769e4f3c6bfcacf470a72024817a41": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "last_checked": "2026-12-16"
   },
   "7c457cfcfccb2b0a3955124852e2f3650822e4176d3c5ef0f5d674c47347d67a": {
@@ -10352,7 +10352,7 @@
     "last_checked": "2026-11-23"
   },
   "d3aadf108474442cc12b7c8000736eee565b238bc8604d2e220660c296203a80": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "last_checked": "2026-12-16"
   },
   "2f693742c8a2f9af5d11dbac8812adcce281b65ff5c02e3025d3570acc2d66c2": {
@@ -11193,7 +11193,7 @@
   },
   "efebb6b98bc5daae8cf4ed634b716702bdf9083a5fed72cd41dd8f7838bd1a67": {
     "consecutive_failures": 0,
-    "last_checked": "2026-12-13"
+    "last_checked": "2026-12-16"
   },
   "89d45a06665db16eafc7bed9086554596ad9505d984cce17d70670c66d5de862": {
     "consecutive_failures": 0,
@@ -11213,7 +11213,7 @@
   },
   "d6cdd3360bf1c97fa742960080b0892c16ee2c4a06682ebc9c9d62ca6cd3f325": {
     "consecutive_failures": 0,
-    "last_checked": "2026-12-15"
+    "last_checked": "2026-12-16"
   },
   "c65bc6a98f6652dece8bb08a9f9ef6e8cc6cb288a9333093076512030ee0cae9": {
     "consecutive_failures": 0,
@@ -11700,27 +11700,27 @@
     "last_checked": "2026-12-16"
   },
   "ae0223bc3549ae49ce2ab48675cf98a01d8e6ff44e50c9b50e599b092e77b9f4": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "last_checked": "2026-12-16"
   },
   "3927d3ab73bd233479d8478bf6cd01992b11c0ca939c2fe4285d8264c65f6fd7": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "last_checked": "2026-12-16"
   },
   "eb3970975befde8cc464c244461a49527757dbaf7eeb0d963bd7c0c8cb5d3d12": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "last_checked": "2026-12-16"
   },
   "45b7ddc99f1d0a477041554546d33ddd8e1b46eb281a439ec7b4971590bcd7fc": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "last_checked": "2026-12-16"
   },
   "bcd611c05e89dda1ae4bdf53ff3f285f8748f819fb377cd5bd3283dbbf89bc21": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "last_checked": "2026-12-16"
   },
   "008cd2169ad8eba20f96f1525be644cf792b75368191f0174367cce6e0771c7a": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "last_checked": "2026-12-16"
   },
   "97cca5549a8642bedbce19dc8a4c1a83aea948d1d9ee31977249eb0827aa01ac": {
@@ -12204,23 +12204,23 @@
     "last_checked": "2026-12-12"
   },
   "e74672f99f9767bca1fbd05eb9a44a851c053005ab5b55a8ed32c4753e045fc0": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "last_checked": "2026-12-16"
   },
   "020b6fe365204a95ee9aaa72faed7573c1bfb05505a0978fb9f706ab47f2e4b1": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "last_checked": "2026-12-16"
   },
   "0837aaad683e56547c14929ed2a88e3aa0b91038e5bcdc173e68e4cc8b751042": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "last_checked": "2026-12-16"
   },
   "c9ceae5ac2c276a388901f2451c413a584959a359f2e19b0783f41b25d241037": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "last_checked": "2026-12-16"
   },
   "33b0b8e60a00d86874bfa6adb2615a0e0a98af489da1fa7973e2ca88ac1a3f41": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "last_checked": "2026-12-16"
   },
   "8a53df85148eba34d0391b50bcedb2b7abc5a0280c3812731014a2b49a6da829": {
@@ -12440,7 +12440,7 @@
     "last_checked": "2026-12-05"
   },
   "8b78a7a7d4a40b55634781e92b58bc32d8e6ac731236d7a85b51871d86c9155a": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_checked": "2026-12-16"
   },
   "dbc3d7e45262f8d730bbd184ab0e114203627fc345ffdb478b6c1363911f1a0b": {
@@ -13092,30 +13092,70 @@
     "last_checked": "2026-12-16"
   },
   "7358634580e9765e6751c45a34484586dbfae4c58a1ed2e9a9d131317cf3d1a3": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_checked": "2026-12-16"
   },
   "4fb53f413504632befb4307c0f56a939823fe38a5e6501c92c42f87a9adb21ce": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_checked": "2026-12-16"
   },
   "31bb4914df18c90083d3758655ccc8a5d795a112588a4e7cce74b845d7b382ef": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_checked": "2026-12-16"
   },
   "6b6c107014ba2c9e6204b64a25dacdcad1e9cb828c0b476b3c725918d77b7518": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_checked": "2026-12-16"
   },
   "2eb8df7a1b35d17ec47d8b0aedb65c87208cf27bb3ca359a926a571c52da7fad": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_checked": "2026-12-16"
   },
   "e15974074c96828819180e1842110aea87c0c44845df8c432b0e230141507282": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_checked": "2026-12-16"
   },
   "6f5a6f11f09c95ec73b48aa32211b1bcb08312636b5ff3a98eb972eb37afd254": {
+    "consecutive_failures": 2,
+    "last_checked": "2026-12-16"
+  },
+  "e091c33e33b52815a51489fee0fa212007dc9ccbf3c939e62da989af310a6d03": {
+    "consecutive_failures": 1,
+    "last_checked": "2026-12-16"
+  },
+  "3df79b8cae6a623fdc3b4c32879ea7e870ceedf8e5fa93c49eaaddad42b82243": {
+    "consecutive_failures": 1,
+    "last_checked": "2026-12-16"
+  },
+  "3a6b215ef227763e563a21c773232b4c894cc28336f68c4b9458ceda7f0b675b": {
+    "consecutive_failures": 1,
+    "last_checked": "2026-12-16"
+  },
+  "e5bf299acdd8e9455255e60e6a8c78f7fa5bcdca1911d846a99525d2f4864c7a": {
+    "consecutive_failures": 1,
+    "last_checked": "2026-12-16"
+  },
+  "937fcec7de7275f927ea3b31365839c3b5206daaec233e9b8974995ff0d6c5a9": {
+    "consecutive_failures": 1,
+    "last_checked": "2026-12-16"
+  },
+  "e24260b27b5ba3da2411a67baff7d74188733a76b92d1c13cf76da54d52ba8ec": {
+    "consecutive_failures": 1,
+    "last_checked": "2026-12-16"
+  },
+  "c4e107b68ca3e640b522eb2156f2419edfa8634737852d0af7ae9b5583264789": {
+    "consecutive_failures": 1,
+    "last_checked": "2026-12-16"
+  },
+  "9c3bb963c950e0ecfaaa0f471e07b3cc41f04ac46944a2b89dd704f785d40eb8": {
+    "consecutive_failures": 1,
+    "last_checked": "2026-12-16"
+  },
+  "c7ce23b5c408e05541eec0327fb3ebe205bd3ad5dd5afdcc170659f4257807ea": {
+    "consecutive_failures": 1,
+    "last_checked": "2026-12-16"
+  },
+  "1d349a894cd9a6bc34ad4f082589bb704c2aded807c970536cf1d00c67be0ada": {
     "consecutive_failures": 1,
     "last_checked": "2026-12-16"
   }
