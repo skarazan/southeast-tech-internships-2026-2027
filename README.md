@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 17, 2026 at 07:42 AM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 17, 2026 at 05:05 PM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -18,12 +18,12 @@ Use this repo to discover and track **tech internships** across software enginee
 |----------|-----------|
 | 💻 [Software Engineering](#-software-engineering) | 238 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 58 |
-| 📊 [Data Science & Analytics](#-data-science--analytics) | 145 |
+| 📊 [Data Science & Analytics](#-data-science--analytics) | 146 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 38 |
-| 🔹 [Other](#-other) | 728 |
+| 🔹 [Other](#-other) | 731 |
 | 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 128 |
-| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 307 |
-| **Total** | **1207** |
+| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 308 |
+| **Total** | **1211** |
 
 ---
 
@@ -46,6 +46,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **The Home Depot** | Business Operations & Management Intern | Atlanta, GA | F26 | [Apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Business-Operations---Management_Req191941?utm_source=Simplify&ref=Simplify) | today |
 | 🔥 **Anduril** | 2027 Supply Chain Intern | Ashville, Ohio, United States, Atlanta, Georgia, United States, Costa Mesa, California, United States and 4 more | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5255827007?gh_jid=5255827007) | 1d ago |
 | **QTS** | Associate Product Owner Intern | Duluth, GA | F26 | [Apply](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713?utm_source=Simplify&ref=Simplify) | 1d ago |
 | 🔥 **Salesforce** | Finance Intern - Finance Operations Associate | Indianapolis, IN, Atlanta and 1 more | F26 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2?utm_source=Simplify&ref=Simplify) | 1d ago |
@@ -501,9 +502,9 @@ Use this repo to discover and track **tech internships** across software enginee
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
 | 🔥 **Anduril** | 2027 Software Engineer Intern - Connected Warfare | Washington, District of Columbia, United States | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) | today |
-| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
 | **HP Inc.** | Personal Systems Engineering Intern | Spring, TX | F26 | [Apply](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404?utm_source=Simplify&ref=Simplify) | today |
 | **HP Inc.** | Personal Systems Engineer Intern | Spring, TX | F26 | [Apply](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1?utm_source=Simplify&ref=Simplify) | today |
+| **T-Mobile** | Summer 2027 Software Engineering Internship | Frisco, Texas | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ384375) | today |
 | **Motorola Solutions** | Communications Systems Engineering Intern (2027 Internship) - In Office | Allen, TX (TX139) | F26 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Communications-Systems-Engineering-Intern--2027-Internship----In-Office_R70065) | 1d ago |
 | **KnowBe4** | Software Engineer Intern | Clearwater, FL | F26 | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8919280002?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Nightwing Intelligence Solutions** | Software Developer Intern/Co-op | Huntsville, AL | F26 | [Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348?utm_source=Simplify&ref=Simplify) | 1d ago |
@@ -816,6 +817,7 @@ Use this repo to discover and track **tech internships** across software enginee
 |---------|------|----------|--------|-------|--------|
 | **University of Phoenix** | Data Engineer Intern | Remote in USA | F26 | [Apply](https://uop.avature.net/careers/JobDetail/26122?utm_source=Simplify&ref=Simplify) | today |
 | **NetApp** | Data Analyst Intern | Morrisville, NC | F26 | [Apply](https://jobs.netapp.com/job/Morrisville-Intern-Data-Analyst-NC-27560/1450622400/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
+| **Paccar** | Data Analyst Intern | McKinney, TX | F26 | [Apply](https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
 | **Carnival Corporation** | Casino Marketing Analytics & AI Automation Intern | Seattle, WA, Miami and 5 more | F26 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624?utm_source=Simplify&ref=Simplify) | 2d ago |
 | **EPRI** | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote in USA, Charlotte, NC | F26 | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209?utm_source=Simplify&ref=Simplify) | 1w ago |
 | **Jones Lang LaSalle** | Data Analytics Intern | Atlanta, GA | F26 | [Apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413?utm_source=Simplify&ref=Simplify) | 1w ago |
@@ -1017,6 +1019,9 @@ Use this repo to discover and track **tech internships** across software enginee
 | **ASML** | Internship- CS DUV Field Service Engineer | Austin, TX, USA | F26 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship--CS-DUV-Field-Service-Engineer_J-00359936) | today |
 | **ASML** | Internship-US CS UIR | Austin, TX, USA | F26 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship-US-CS-UIR_J-00360556) | today |
 | **ASML** | Internship- Applications Engineer | Dallas, TX, USA | F26 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Dallas-TX-USA/Internship--Applications-Engineer_J-00359627) | today |
+| **Paccar** | Software Development Intern | McKinney, TX | F26 | [Apply](https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
+| **The Home Depot** | Business Operations & Management Intern | Atlanta, GA | F26 | [Apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Business-Operations---Management_Req191941?utm_source=Simplify&ref=Simplify) | today |
+| **Kontoor Brands** | Data Science Intern - Demand Planning | Greensboro, NC | F26 | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011?utm_source=Simplify&ref=Simplify) | today |
 | 🔥 **Anduril** | 2027 Supply Chain Intern | Ashville, Ohio, United States, Atlanta, Georgia, United States, Costa Mesa, California, United States and 4 more | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5255827007?gh_jid=5255827007) | 1d ago |
 | **Motorola Solutions** | Software Development Intern - Summer 2027 Internship | Utah Remote Work | S27 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446) | 1d ago |
 | **Motorola Solutions** | Software System Technologist Intern (Summer 2027 Internship) | Allen, TX (TX139) | S27 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Software-System-Technologist-Intern--Summer-2027-Internship-_R70511) | 1d ago |
