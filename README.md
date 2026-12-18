@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 17, 2026 at 11:34 PM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 18, 2026 at 07:20 AM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 238 |
+| 💻 [Software Engineering](#-software-engineering) | 236 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 58 |
 | 📊 [Data Science & Analytics](#-data-science--analytics) | 146 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 37 |
 | 🔹 [Other](#-other) | 726 |
-| 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 127 |
+| 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 126 |
 | 🍑 [Roles Open in GA](#-roles-open-in-ga) | 307 |
-| **Total** | **1205** |
+| **Total** | **1203** |
 
 ---
 
@@ -362,7 +362,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
-| 🔥 **Tesla** | Software Engineer Intern - Module Infrastructure, Terafab | Austin, TX | F26 | [Apply](https://www.tesla.com/careers/search/job/293401?utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **Tesla** | Software Engineer Intern - Module Infrastructure, Terafab 🔒 | Austin, TX | F26 | 🔒 Closed | today |
 | 🔥 **Anduril** | 2027 Software Engineer Intern - Connected Warfare | Washington, District of Columbia, United States | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) | 1d ago |
 | 🔥 **Anduril** | 2027 Supply Chain Intern | Ashville, Ohio, United States, Atlanta, Georgia, United States, Costa Mesa, California, United States and 4 more | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5255827007?gh_jid=5255827007) | 2d ago |
 | 🔥 **Instacart** | Machine Learning Engineer, PhD Intern | United States - Remote | F26 | [Apply](https://instacart.careers/job/?gh_jid=8487902) | 2d ago |
@@ -501,8 +501,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
-| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
-| 🔥 **Tesla** | Software Engineer Intern - Module Infrastructure, Terafab | Austin, TX | F26 | [Apply](https://www.tesla.com/careers/search/job/293401?utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **Tesla** | Software Engineer Intern - Module Infrastructure, Terafab 🔒 | Austin, TX | F26 | 🔒 Closed | today |
 | 🔥 **Anduril** | 2027 Software Engineer Intern - Connected Warfare | Washington, District of Columbia, United States | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) | 1d ago |
 | **HP Inc.** | Personal Systems Engineering Intern | Spring, TX | F26 | [Apply](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **HP Inc.** | Personal Systems Engineer Intern | Spring, TX | F26 | [Apply](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1?utm_source=Simplify&ref=Simplify) | 1d ago |
