@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 18, 2026 at 07:20 AM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 18, 2026 at 04:52 PM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 236 |
-| 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 58 |
-| 📊 [Data Science & Analytics](#-data-science--analytics) | 146 |
+| 💻 [Software Engineering](#-software-engineering) | 240 |
+| 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 59 |
+| 📊 [Data Science & Analytics](#-data-science--analytics) | 148 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 37 |
-| 🔹 [Other](#-other) | 726 |
+| 🔹 [Other](#-other) | 728 |
 | 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 126 |
-| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 307 |
-| **Total** | **1203** |
+| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 308 |
+| **Total** | **1212** |
 
 ---
 
@@ -46,6 +46,8 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **Bosch** | Video Production Intern - Summer 2027 - Diablo Tools | Atlanta, GA | S27 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167960469) | today |
+| **Vertiv** | Technical Innovation Intern | Columbus, OH | F26 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279288?utm_source=Simplify&ref=Simplify) | today |
 | **The Home Depot** | Business Operations & Management Intern | Atlanta, GA | F26 | [Apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Business-Operations---Management_Req191941?utm_source=Simplify&ref=Simplify) | 1d ago |
 | 🔥 **Anduril** | 2027 Supply Chain Intern | Ashville, Ohio, United States, Atlanta, Georgia, United States, Costa Mesa, California, United States and 4 more | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5255827007?gh_jid=5255827007) | 2d ago |
 | **QTS** | Associate Product Owner Intern | Duluth, GA | F26 | [Apply](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713?utm_source=Simplify&ref=Simplify) | 2d ago |
@@ -193,7 +195,6 @@ Use this repo to discover and track **tech internships** across software enginee
 | 🔥 **Anduril** | 2027 Software Engineer Intern | Atlanta, Georgia, United States, Boston, Massachusetts, United States, Broomfield, Colorado, United States and 6 more | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007) | 2mo ago |
 | **Elevance Health** | Engineering Intern | Indianapolis, IN, Richmond and 5 more | F26 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **Elevance Health** | Engineering Graduate Intern | Indianapolis, IN, Richmond and 5 more | F26 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Graduate-Intern---Summer-2027_JR209082?utm_source=Simplify&ref=Simplify) | 2mo ago |
-| **Elevance Health** | Data Analytics Intern | Indianapolis, IN, Richmond and 5 more | F26 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Data-Analytics-Undergraduate-Intern---Summer-2027_JR209076?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **Elevance Health** | Data Analyst Graduate Intern | Indianapolis, IN, Richmond and 5 more | F26 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Data-Analyst-Graduate-Intern---Summer-2027_JR209074-1?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **Johnson & Johnson** | Production, Planning & Logistic Co-Op | Cornelia, Georgia, United States of America | F26 | [Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Cornelia-Georgia-United-States-of-America/PP-L-Co-Op_R-098908) | 2mo ago |
 | **Veeam Software** | Competitive Intelligence AI Engineer Intern | Georgia | F26 | [Apply](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955279101?utm_source=Simplify&ref=Simplify) | 2mo ago |
@@ -501,6 +502,10 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
+| **Investure** | Software Engineer Intern | Charlottesville, VA | F26 | [Apply](https://investure.bamboohr.com/careers/87/?utm_source=Simplify&ref=Simplify) | today |
+| **GM Financial** | Software Engineer Intern | Irving, TX | F26 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496?utm_source=Simplify&ref=Simplify) | today |
+| **Shell** | Digital Technology Intern | Houston, TX | F26 | [Apply](https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Texas---Houston---Woodcreek/Digital-Technology-Intern_R216813?utm_source=Simplify&ref=Simplify) | today |
 | 🔥 **Tesla** | Software Engineer Intern - Module Infrastructure, Terafab 🔒 | Austin, TX | F26 | 🔒 Closed | today |
 | 🔥 **Anduril** | 2027 Software Engineer Intern - Connected Warfare | Washington, District of Columbia, United States | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) | 1d ago |
 | **HP Inc.** | Personal Systems Engineering Intern | Spring, TX | F26 | [Apply](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404?utm_source=Simplify&ref=Simplify) | 1d ago |
@@ -751,6 +756,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **Tanium** | AI Data Scientist Intern | Emeryville, CA, Durham and 1 more | F26 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8176472?utm_source=Simplify&ref=Simplify) | today |
 | 🔥 **Instacart** | Machine Learning Engineer, PhD Intern | United States - Remote | F26 | [Apply](https://instacart.careers/job/?gh_jid=8487902) | 2d ago |
 | 🔥 **Instacart** | Machine Learning PhD Intern, Economics | United States - Remote | F26 | [Apply](https://instacart.careers/job/?gh_jid=8487972) | 2d ago |
 | **BioMarin** | AI Data Scientist Intern | Remote in USA | F26 | [Apply](https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | 3d ago |
@@ -816,6 +822,10 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **GM Financial** | Data Engineer Intern | Fort Worth, TX | F26 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488?utm_source=Simplify&ref=Simplify) | today |
+| **PODS** | Marketing Analytics/Business Intelligence Intern | Clearwater, FL | F26 | [Apply](https://recruiting.ultipro.com/POD1000PODSE/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=47170823-3853-4c9d-85f1-cd0ec2ff5f5a&utm_source=Simplify&ref=Simplify) | today |
+| **Kontoor Brands** | Data & Analytics Intern - Analytics & Data Governance | Greensboro, NC | F26 | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006?utm_source=Simplify&ref=Simplify) | today |
+| **Biogen** | Real World Data Analytics Intern | Remote in USA | F26 | [Apply](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750?utm_source=Simplify&ref=Simplify) | today |
 | **University of Phoenix** | Data Engineer Intern | Remote in USA | F26 | [Apply](https://uop.avature.net/careers/JobDetail/26122?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **NetApp** | Data Analyst Intern | Morrisville, NC | F26 | [Apply](https://jobs.netapp.com/job/Morrisville-Intern-Data-Analyst-NC-27560/1450622400/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Paccar** | Data Analyst Intern | McKinney, TX | F26 | [Apply](https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 1d ago |
@@ -859,7 +869,6 @@ Use this repo to discover and track **tech internships** across software enginee
 | **Hyster-Yale Materials Handling** | Business Analytics Intern | Greenville, NC | F26 | [Apply](https://hysteryale.wd1.myworkdayjobs.com/hyster-yalecareers/job/HY-US-Greenville-NC-Headquarters/Summer-2027-Business-Analytics-Intern_R8539?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **Intercontinental Exchange** | Audit Analytics Intern | Atlanta, GA | F26 | [Apply](https://ice.jibeapply.com/jobs/14069?icims=1&utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **Intercontinental Exchange** | Quantitative Financial Analytics Intern | Atlanta, GA | F26 | [Apply](https://ice.jibeapply.com/jobs/14055?icims=1&utm_source=Simplify&ref=Simplify) | 1mo ago |
-| **GM financial** | Data Engineer Intern | Arlington, TX | F26 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261197?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **Axiom Space** | Enterprise Data Analyst Intern - Power BI & Data Quality | Houston, TX | F26 | [Apply](https://axiomspace.wd5.myworkdayjobs.com/External_Career_Site/job/Houston/Enterprise-Data-Analyst-Intern--Power-BI---Data-Quality--Summer-2027-_JR100823?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **Revantage Corporate Services** | Insurance Technology & AI Analytics Intern | Dallas, TX, Chicago and 1 more | F26 | [Apply](https://revantage.wd1.myworkdayjobs.com/Revantage/job/Chicago-IL/Insurance-Technology---AI-Analytics-Intern--Summer-2027_JR104539?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **Philips** | AI & Analytics Analyst Intern | Nashville, TN | F26 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Nashville-Tennessee-United-States/Intern---AI---Analytics-Analyst---Nashville--TN---Spring-2027_593012?utm_source=Simplify&ref=Simplify) | 1mo ago |
@@ -893,7 +902,6 @@ Use this repo to discover and track **tech internships** across software enginee
 | **LexisNexis Risk Solutions** | Data Analyst Intern | Alpharetta, GA | F26 | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA-Alderman/Data-Analyst-Intern_R119377?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **American Express** | Data Engineer Intern - Enterprise Technology Services | Sunrise, FL | F26 | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012781?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **American Express** | Data Analytics Intern - Enterprise Technology Services | Charlotte, NC | F26 | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012784?utm_source=Simplify&ref=Simplify) | 2mo ago |
-| **Elevance Health** | Data Analytics Intern | Indianapolis, IN, Richmond and 5 more | F26 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Data-Analytics-Undergraduate-Intern---Summer-2027_JR209076?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **Elevance Health** | Data Analyst Graduate Intern | Indianapolis, IN, Richmond and 5 more | F26 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Data-Analyst-Graduate-Intern---Summer-2027_JR209074-1?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **Dallas Fort Worth International Airport** | Undergraduate Intern - Enterprise Data & Analytics | Texas | F26 | [Apply](https://dfwairport.wd5.myworkdayjobs.com/External/job/DFW-Intl-Airport-Board/XMLNAME-2027-Undergraduate-Summer-Internship---Enterprise-Data---Analytics_JR102162-1?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **Southwest Airlines** | Customer Experience and Analytics Data Science Intern | Dallas, TX | F26 | [Apply](https://swa.wd1.myworkdayjobs.com/external/job/TX-Dallas/Summer-2027-Customer-Experience---Analytics-Data-Science-Internship_R-2026-73023?utm_source=Simplify&ref=Simplify) | 2mo ago |
@@ -1015,6 +1023,9 @@ Use this repo to discover and track **tech internships** across software enginee
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
 | **Extant Aerospace** | Test Engineer Intern | Melbourne, FL | F26 | [Apply](https://extantaero.bamboohr.com/careers/206/?utm_source=Simplify&ref=Simplify) | today |
+| **Bosch** | Video Production Intern - Summer 2027 - Diablo Tools | Atlanta, GA | S27 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167960469) | today |
+| **SIDEARM Sports** | Partner Intelligence Intern | Dallas, TX | F26 | [Apply](https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680?utm_source=Simplify&ref=Simplify) | today |
+| **Learfield** | Partner Intelligence Intern | Dallas, TX | F26 | [Apply](https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1?utm_source=Simplify&ref=Simplify) | today |
 | **ASML** | Internship - Mechanical Install | Austin, TX, USA | F26 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Mechanical-Install_J-00360213) | 1d ago |
 | **ASML** | Internship - CS EUV Sustaining | Austin, TX, USA | F26 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---CS-EUV-Sustaining_J-00360153) | 1d ago |
 | **ASML** | Internship- CS DUV Field Service Engineer | Austin, TX, USA | F26 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship--CS-DUV-Field-Service-Engineer_J-00359936) | 1d ago |
@@ -1184,7 +1195,7 @@ Use this repo to discover and track **tech internships** across software enginee
 | **CareSource** | Clinical Operations Business Analyst Intern | Remote in USA | F26 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Clinical-Operations-Business-Analyst_R14353?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **JSX** | Commercial Intern | Dallas, TX | F26 | [Apply](https://jsx.wd503.myworkdayjobs.com/JSX_Careers/job/Dallas-Headquarters/Commercial-Intern_R-100729?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **Federal Home Loan Bank of Dallas** | Accounting Tech Solutions Intern | Irving, TX | F26 | [Apply](https://fhlb.wd1.myworkdayjobs.com/FHLB_Careers/job/Irving-TX/Accounting-Tech-Solutions-Intern_REQ-444?utm_source=Simplify&ref=Simplify) | 1mo ago |
-| **AT&T** | LegalEdge Intern | Dallas, Texas | F26 | [Apply](https://www.att.jobs/job/dallas/legaledge-intern/117/103258167056) | 1mo ago |
+| **AT&T** | LegalEdge Intern 🔒 | Dallas, Texas | F26 | 🔒 Closed | 1mo ago |
 | **APEX Analytix** | Product Management Intern | Greensboro, NC | F26 | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/116e13fe-7202-45ba-a119-a81af4fcb4b9?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **GlobalFoundries** | AI Processor Hardware/Software Integration Engineer Intern | Richardson, TX | F26 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/AI-Processor-Hardware-Software-Integration-Engineer-Intern--Summer-2027-_JR-2604028?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **Martin Marietta** | Telematics Intern | Dallas, TX | F26 | [Apply](https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Dallas-TX/Intern--Telematics--Summer-2027-_JR024021-1?utm_source=Simplify&ref=Simplify) | 1mo ago |
