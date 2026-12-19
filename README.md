@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 18, 2026 at 11:28 PM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 19, 2026 at 06:48 AM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -20,10 +20,10 @@ Use this repo to discover and track **tech internships** across software enginee
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 59 |
 | 📊 [Data Science & Analytics](#-data-science--analytics) | 147 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 35 |
-| 🔹 [Other](#-other) | 727 |
-| 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 124 |
+| 🔹 [Other](#-other) | 728 |
+| 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 125 |
 | 🍑 [Roles Open in GA](#-roles-open-in-ga) | 305 |
-| **Total** | **1205** |
+| **Total** | **1206** |
 
 ---
 
@@ -46,6 +46,8 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| 🔥 **Anduril** | 2027 Electrical Engineer Intern | Atlanta, Georgia, United States, Boston, Massachusetts, United States, Broomfield, Colorado, United States and 6 more | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148101007?gh_jid=5148101007) | today |
+| 🔥 **Anduril** | 2027 Manufacturing Engineer Intern | Atlanta, Georgia, United States, Boston, Massachusetts, United States, Broomfield, Colorado, United States and 5 more | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5153218007?gh_jid=5153218007) | today |
 | **Bosch** | Video Production Intern - Summer 2027 - Diablo Tools | Atlanta, GA | S27 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167960469) | 1d ago |
 | **Vertiv** | Technical Innovation Intern | Columbus, OH | F26 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279288?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **The Home Depot** | Business Operations & Management Intern | Atlanta, GA | F26 | [Apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Business-Operations---Management_Req191941?utm_source=Simplify&ref=Simplify) | 2d ago |
@@ -68,10 +70,10 @@ Use this repo to discover and track **tech internships** across software enginee
 | **NCR Voyix** | Software Engineer Intern | Atlanta, GA | F26 | [Apply](https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3?utm_source=Simplify&ref=Simplify) | 2w ago |
 | **RaceTrac** | Data Governance Intern | Atlanta, GA | F26 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042?utm_source=Simplify&ref=Simplify) | 2w ago |
 | **Jones Lang LaSalle** | Data Analytics Intern | Atlanta, GA | F26 | [Apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413?utm_source=Simplify&ref=Simplify) | 2w ago |
-| **Sonatype** | Software Engineer Intern | Atlanta, GA | F26 | [Apply](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply?utm_source=Simplify&ref=Simplify) | 2w ago |
 | **Elevance Health** | Behavioral Health Product Management Intern | Atlanta, GA | F26 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Behavioral-Health-Product-Management-Intern--Summer-2027_JR211600-1?utm_source=Simplify&ref=Simplify) | 2w ago |
 | **CareBridge** | Engineering Intern | Indianapolis, IN, Richmond and 7 more | F26 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2?utm_source=Simplify&ref=Simplify) | 2w ago |
 | **CareBridge** | Engineering Graduate Intern | Indianapolis, IN, Richmond and 7 more | F26 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Graduate-Intern---Summer-2027_JR209082-2?utm_source=Simplify&ref=Simplify) | 2w ago |
+| **Sonatype** | Software Engineer Intern 🔒 | Atlanta, GA | F26 | 🔒 Closed | 2w ago |
 | **PrizePicks** | Data Science Internship - Spring 2027 | Atlanta, GA preferred, Remote | Sp27 | [Apply](https://prizepicks.com/position?gh_jid=8209421003) | 2w ago |
 | **RaceTrac** | Operation Data and Analytics Intern | Atlanta, GA | F26 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034?utm_source=Simplify&ref=Simplify) | 2w ago |
 | **RaceTrac** | Retail Technologies Intern | Atlanta, GA | F26 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046?utm_source=Simplify&ref=Simplify) | 2w ago |
@@ -273,7 +275,6 @@ Use this repo to discover and track **tech internships** across software enginee
 | **Citizens Financial Group** | Data Analyst Intern - Multiple Teams | Boston, MA, Johnston and 3 more | F26 | [Apply](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/49282?utm_source=Simplify&ref=Simplify) | 3mo ago |
 | **Citizens Financial Group** | Business Insights Intern - Multiple Teams | Boston, MA, Johnston and 3 more | F26 | [Apply](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/49283?utm_source=Simplify&ref=Simplify) | 3mo ago |
 | **Cox** | Financial Analyst Intern | Atlanta GA | F26 | [Apply](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Financial-Analyst-Intern_R202682419) | 3mo ago |
-| **Immuta** | Full-Stack Engineering Intern - Summer 2027 | Columbus, OH | S27 | [Apply](https://jobs.lever.co/immuta/b9b21075-74a4-4b64-8f1b-f0be1fb0b24d/apply?utm_source=Simplify&ref=Simplify) | 3mo ago |
 | **Cox** | Cybersecurity Intern - Summer 2027 | Atlanta GA | S27 | [Apply](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Cybersecurity-Intern---Summer-2027_R202682288) | 3mo ago |
 | **Cox** | Quality Assurance Engineering Intern - Summer 2027 | Atlanta GA | S27 | [Apply](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Quality-Assurance-Engineering-Intern---Summer-2027_R202682363) | 3mo ago |
 | **Cox** | Application Support Engineering Intern - Summer 2027 | Atlanta GA | S27 | [Apply](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Application-Support-Engineering-Intern---Summer-2027_R202682358) | 3mo ago |
@@ -285,6 +286,7 @@ Use this repo to discover and track **tech internships** across software enginee
 | **Cox** | ServiceNow Support Intern - Summer 2027 | Atlanta GA | S27 | [Apply](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/ServiceNow-Support-Intern---Summer-2027_R202682344) | 3mo ago |
 | **Cox** | AI/Automation Intern - Summer 2027 | Atlanta GA | S27 | [Apply](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/AI-Automation-Intern---Summer-2027_R202682342) | 3mo ago |
 | **Cox** | Infrastructure Automation Intern - Summer 2027 | Atlanta GA | S27 | [Apply](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Infrastructure-Automation-Intern---Summer-2027_R202682338) | 3mo ago |
+| **Immuta** | Full-Stack Engineering Intern - Summer 2027 🔒 | Columbus, OH | S27 | 🔒 Closed | 3mo ago |
 | **Equifax** | Security Intern | USA - Georgia - Alpharetta - 30005 | F26 | [Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Security-Intern_J00178958) | 3mo ago |
 | **Equifax** | Data Analytics Intern | USA - Georgia - Alpharetta - 30005 | F26 | [Apply](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/Data-Analytics-Intern_J00178975-1) | 3mo ago |
 | **ABB** | Application Engineering Intern - Summer 2027 | Lombard, IL, Alpharetta and 1 more | S27 | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Alpharetta-Georgia-United-States-of-America/Application-Engineering-Intern---Summer-2027_JR00045706?utm_source=Simplify&ref=Simplify) | 3mo ago |
@@ -361,6 +363,9 @@ Use this repo to discover and track **tech internships** across software enginee
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
 | 🔥 **Cisco** | Software Engineer Full Stack / Backend 1 Intern | Research Triangle Park, Durham, NC and 5 more | F26 | [Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924?utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **Anduril** | 2027 Electrical Engineer Intern | Atlanta, Georgia, United States, Boston, Massachusetts, United States, Broomfield, Colorado, United States and 6 more | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148101007?gh_jid=5148101007) | today |
+| 🔥 **Anduril** | 2027 Manufacturing Engineer Intern | Atlanta, Georgia, United States, Boston, Massachusetts, United States, Broomfield, Colorado, United States and 5 more | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5153218007?gh_jid=5153218007) | today |
+| 🔥 **Pinterest** | UX Quantitative Research Intern (USA) 🔒 | Remote, US, San Francisco, CA, US, Seattle, WA, US and 1 more | S27 | 🔒 Closed | today |
 | 🔥 **Tesla** | Software Engineer Intern - Module Infrastructure, Terafab 🔒 | Austin, TX | F26 | 🔒 Closed | 1d ago |
 | 🔥 **Anduril** | 2027 Software Engineer Intern - Connected Warfare | Washington, District of Columbia, United States | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) | 2d ago |
 | 🔥 **Anduril** | 2027 Supply Chain Intern | Ashville, Ohio, United States, Atlanta, Georgia, United States, Costa Mesa, California, United States and 4 more | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5255827007?gh_jid=5255827007) | 3d ago |
@@ -385,7 +390,7 @@ Use this repo to discover and track **tech internships** across software enginee
 | 🔥 **Intel** | Design Verification Engineer Intern | Austin, TX, Santa Clara and 5 more | F26 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Colorado-Fort-Collins/Design-Verification-Intern-2027_JR0287646?utm_source=Simplify&ref=Simplify) | 3w ago |
 | 🔥 **Anduril** | Winter 2027 Technical Program Management Co-op | Washington, District of Columbia, United States | Sp27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236571007?gh_jid=5236571007) | 3w ago |
 | 🔥 **Home Depot** | Product & Engineering Co-Op | STORE SUPPORT CENTER, ATLANTA - 9090 | F26 | [Apply](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Product---Engineering-Co-Op_Req199630) | 4w ago |
-| 🔥 **Optiver** | FPGA Engineer Intern (Summer 2027 - Austin) | Austin, Texas, United States | S27 | [Apply](https://www.optiver.com/join-us/jobs/8641352002/?gh_jid=8641352002) | 1mo ago |
+| 🔥 **Optiver** | FPGA Engineer Intern (Summer 2027 - Austin) 🔒 | Austin, Texas, United States | S27 | 🔒 Closed | 1mo ago |
 | 🔥 **Google** | People Analytics Intern | SF, Chicago, IL and 5 more | F26 | [Apply](https://www.google.com/about/careers/applications/jobs/results/81809776362562246?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | 🔥 **Anduril** | 2027 Mission Operations Engineer Intern | Honolulu, Hawaii, United States, Washington, District of Columbia, United States | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5297134007?gh_jid=5297134007) | 1mo ago |
 | 🔥 **Northrop Grumman** | Optics/Photonic Engineering Intern | Apopka, FL | F26 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-Optics-Photonic-Engineering-Intern---Apopka-FL_R10260049?utm_source=Simplify&ref=Simplify) | 1mo ago |
@@ -497,6 +502,7 @@ Use this repo to discover and track **tech internships** across software enginee
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
 | 🔥 **Cisco** | Software Engineer Full Stack / Backend 1 Intern | Research Triangle Park, Durham, NC and 5 more | F26 | [Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924?utm_source=Simplify&ref=Simplify) | today |
+| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
 | **Investure** | Software Engineer Intern | Charlottesville, VA | F26 | [Apply](https://investure.bamboohr.com/careers/87/?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **GM Financial** | Software Engineer Intern | Irving, TX | F26 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Shell** | Digital Technology Intern | Houston, TX | F26 | [Apply](https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Texas---Houston---Woodcreek/Digital-Technology-Intern_R216813?utm_source=Simplify&ref=Simplify) | 1d ago |
@@ -529,9 +535,9 @@ Use this repo to discover and track **tech internships** across software enginee
 | **T-Mobile** | Summer 2027 Site Reliability Engineering, Supply Chain Technology Internship | Atlanta, Georgia | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering--Supply-Chain-Technology-Internship_REQ384368) | 1w ago |
 | **Integration Innovation (i3)** | Software Engineering Intern | Huntsville, AL | F26 | [Apply](https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | 2w ago |
 | **NCR Voyix** | Software Engineer Intern | Atlanta, GA | F26 | [Apply](https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3?utm_source=Simplify&ref=Simplify) | 2w ago |
-| **Sonatype** | Software Engineer Intern | Atlanta, GA | F26 | [Apply](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply?utm_source=Simplify&ref=Simplify) | 2w ago |
 | **Jabil** | Software Engineer Intern - Power Electronics | St. Petersburg, FL | F26 | [Apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637?utm_source=Simplify&ref=Simplify) | 2w ago |
 | **Vertiv** | Software Engineering Intern - Summer 2027 | Austin, TX | S27 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290087?utm_source=Simplify&ref=Simplify) | 2w ago |
+| **Sonatype** | Software Engineer Intern 🔒 | Atlanta, GA | F26 | 🔒 Closed | 2w ago |
 | **Texas Capital Bank** | Technology Intern | Richardson, TX | F26 | [Apply](https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1?utm_source=Simplify&ref=Simplify) | 2w ago |
 | 🔥 **NVIDIA** | Deep Learning Software Engineer Intern | Toronto, ON, Canada and 2 more | F26 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1?utm_source=Simplify&ref=Simplify) | 2w ago |
 | 🔥 **NVIDIA** | Software Engineer Intern - AI Inference Systems | Canada, Remote in Canada | F26 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447?utm_source=Simplify&ref=Simplify) | 2w ago |
@@ -968,6 +974,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| 🔥 **Anduril** | 2027 Electrical Engineer Intern | Atlanta, Georgia, United States, Boston, Massachusetts, United States, Broomfield, Colorado, United States and 6 more | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148101007?gh_jid=5148101007) | today |
 | **Celestica** | Student Intern - Software & Hardware Engineer | Austin, TX | F26 | [Apply](https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 4d ago |
 | **Parsons** | Electrical Engineering Intern | Huntsville, AL | F26 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Electrical-Engineering-Intern---Summer-2027_R188919?utm_source=Simplify&ref=Simplify) | 4d ago |
 | **Motorola Solutions** | Electrical Engineering Intern-Summer 2027 | Plantation, FL | S27 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Electrical-Engineering-Intern-Summer-2027_R70793-1) | 6d ago |
@@ -980,7 +987,7 @@ Use this repo to discover and track **tech internships** across software enginee
 | **Trinzic** | Defense & Intel Electrical Engineer Intern - Defense & Intel | Orlando, FL, King of Prussia and 19 more | F26 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/Defense---Intel--D-I----Electrical-or-Computer-Engineering-Internship_R3001233?utm_source=Simplify&ref=Simplify) | 3w ago |
 | **Sierra Space** | Electrical Engineering Intern - Electrical Engineering | Madison, WI, Centennial and 7 more | F26 | [Apply](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Electrical-Engineering_R26563-1?utm_source=Simplify&ref=Simplify) | 3w ago |
 | **Renesas Electronics** | Firmware Engineer Intern | Austin, TX | F26 | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000162784555?utm_source=Simplify&ref=Simplify) | 4w ago |
-| 🔥 **Optiver** | FPGA Engineer Intern (Summer 2027 - Austin) | Austin, Texas, United States | S27 | [Apply](https://www.optiver.com/join-us/jobs/8641352002/?gh_jid=8641352002) | 1mo ago |
+| 🔥 **Optiver** | FPGA Engineer Intern (Summer 2027 - Austin) 🔒 | Austin, Texas, United States | S27 | 🔒 Closed | 1mo ago |
 | **Southern States, LLC** | Electrical Engineer Intern | Hampton, GA | F26 | [Apply](https://southernstatesllc.applytojob.com/apply/NL0wxVo8tr/Summer-2027-Electrical-Engineering-Intern-SATD1?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **CesiumAstro** | Electrical Engineering Intern - FPGA | Melbourne, FL | F26 | [Apply](https://jobs.lever.co/CesiumAstro/fc86b32c-9320-4da0-80ae-18f02bc37316/apply?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **CesiumAstro** | Electrical Engineering Intern - Hardware 🔒 | Melbourne, FL | F26 | 🔒 Closed | 1mo ago |
@@ -1019,6 +1026,8 @@ Use this repo to discover and track **tech internships** across software enginee
 | **Santander** | Digital Product Management & Transformation Intern | Miami, FL, NYC | F26 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856?utm_source=Simplify&ref=Simplify) | today |
 | **Apex Clean Energy** | Performance Engineering Summer Associate Intern | Charlottesville, VA | F26 | [Apply](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167964129?utm_source=Simplify&ref=Simplify) | today |
 | **Ambiq** | MCU Software Security Intern | Austin, TX | F26 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009?utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **Anduril** | 2027 Manufacturing Engineer Intern | Atlanta, Georgia, United States, Boston, Massachusetts, United States, Broomfield, Colorado, United States and 5 more | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5153218007?gh_jid=5153218007) | today |
+| 🔥 **Pinterest** | UX Quantitative Research Intern (USA) 🔒 | Remote, US, San Francisco, CA, US, Seattle, WA, US and 1 more | S27 | 🔒 Closed | today |
 | **Extant Aerospace** | Test Engineer Intern | Melbourne, FL | F26 | [Apply](https://extantaero.bamboohr.com/careers/206/?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Bosch** | Video Production Intern - Summer 2027 - Diablo Tools | Atlanta, GA | S27 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167960469) | 1d ago |
 | **SIDEARM Sports** | Partner Intelligence Intern | Dallas, TX | F26 | [Apply](https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680?utm_source=Simplify&ref=Simplify) | 1d ago |
