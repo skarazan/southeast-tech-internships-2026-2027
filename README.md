@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 19, 2026 at 11:10 PM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 20, 2026 at 06:55 AM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 233 |
+| 💻 [Software Engineering](#-software-engineering) | 234 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 59 |
 | 📊 [Data Science & Analytics](#-data-science--analytics) | 145 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 35 |
-| 🔹 [Other](#-other) | 727 |
+| 🔹 [Other](#-other) | 728 |
 | 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 124 |
 | 🍑 [Roles Open in GA](#-roles-open-in-ga) | 306 |
-| **Total** | **1199** |
+| **Total** | **1201** |
 
 ---
 
@@ -500,6 +500,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
 | 🔥 **Cisco** | Software Engineer Full Stack / Backend 1 Intern | Research Triangle Park, Durham, NC and 5 more | F26 | [Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Investure** | Software Engineer Intern | Charlottesville, VA | F26 | [Apply](https://investure.bamboohr.com/careers/87/?utm_source=Simplify&ref=Simplify) | 2d ago |
 | **GM Financial** | Software Engineer Intern | Irving, TX | F26 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496?utm_source=Simplify&ref=Simplify) | 2d ago |
@@ -1011,6 +1012,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **Labelbox** | Cyber Security Intern (contract)  | Remote, United States | F26 | [Apply](https://job-boards.greenhouse.io/labelbox/jobs/5177341007) | today |
 | **Leidos** | Technical Intern | Remote, US | F26 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Remote-US/Technical-Intern_R-00199432) | 1d ago |
 | **Leidos** | Power Delivery Engineering Intern | Durham, NC | F26 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Durham-NC/Power-Delivery-Engineering-Intern_R-00198282) | 1d ago |
 | **Leidos** | Migration Project Management Intern | 6314 Remote, Teleworker US | F26 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Migration-Project-Management-Intern_R-00198786) | 1d ago |
