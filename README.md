@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 20, 2026 at 11:39 PM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 21, 2026 at 09:41 AM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 233 |
+| 💻 [Software Engineering](#-software-engineering) | 234 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 59 |
 | 📊 [Data Science & Analytics](#-data-science--analytics) | 145 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 35 |
 | 🔹 [Other](#-other) | 723 |
 | 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 123 |
 | 🍑 [Roles Open in GA](#-roles-open-in-ga) | 305 |
-| **Total** | **1195** |
+| **Total** | **1196** |
 
 ---
 
@@ -498,6 +498,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
 | 🔥 **Cisco** | Software Engineer Full Stack / Backend 1 Intern | Research Triangle Park, Durham, NC and 5 more | F26 | [Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924?utm_source=Simplify&ref=Simplify) | 2d ago |
 | **Investure** | Software Engineer Intern | Charlottesville, VA | F26 | [Apply](https://investure.bamboohr.com/careers/87/?utm_source=Simplify&ref=Simplify) | 3d ago |
 | **GM Financial** | Software Engineer Intern | Irving, TX | F26 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496?utm_source=Simplify&ref=Simplify) | 3d ago |
