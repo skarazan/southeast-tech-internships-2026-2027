@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 22, 2026 at 08:48 AM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 22, 2026 at 05:58 PM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 237 |
+| 💻 [Software Engineering](#-software-engineering) | 235 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 59 |
 | 📊 [Data Science & Analytics](#-data-science--analytics) | 148 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 36 |
-| 🔹 [Other](#-other) | 729 |
+| 🔹 [Other](#-other) | 732 |
 | 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 124 |
-| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 305 |
-| **Total** | **1209** |
+| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 306 |
+| **Total** | **1210** |
 
 ---
 
@@ -46,6 +46,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **Illinois Tool Works** | Software Development Intern | Pennsylvania, Delaware, Washington and 15 more | F26 | [Apply](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781?utm_source=Simplify&ref=Simplify) | today |
 | **WEG** | Product Management Intern 🔒 | Duluth, GA | F26 | 🔒 Closed | today |
 | **WEG** | Application Engineer Intern 🔒 | Duluth, GA | F26 | 🔒 Closed | today |
 | 🔥 **Anduril** | 2027 Electrical Engineer Intern | Atlanta, Georgia, United States, Boston, Massachusetts, United States, Broomfield, Colorado, United States and 6 more | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148101007?gh_jid=5148101007) | 3d ago |
@@ -364,6 +365,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| 🔥 **Dropbox** | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | S27 | [Apply](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) | today |
 | 🔥 **Cisco** | Site Reliability Engineer I (Intern) - United States | RTP, North Carolina, US | F26 | [Apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867) | today |
 | 🔥 **Cisco** | Software Engineer Full Stack / Backend 1 Intern | Research Triangle Park, Durham, NC and 5 more | F26 | [Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924?utm_source=Simplify&ref=Simplify) | 3d ago |
 | 🔥 **Anduril** | 2027 Electrical Engineer Intern | Atlanta, Georgia, United States, Boston, Massachusetts, United States, Broomfield, Colorado, United States and 6 more | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148101007?gh_jid=5148101007) | 3d ago |
@@ -378,7 +380,6 @@ Use this repo to discover and track **tech internships** across software enginee
 | 🔥 **Salesforce** | Finance Intern - Finance Operations Associate | Indianapolis, IN, Atlanta and 1 more | F26 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2?utm_source=Simplify&ref=Simplify) | 6d ago |
 | 🔥 **Pinterest** | Content Enablement Intern 2027 (USA) 🔒 | San Francisco, CA, US, Remote, US | S27 | 🔒 Closed | 1w ago |
 | 🔥 **Northrop Grumman** | Software Engineer Intern | Melbourne, FL | F26 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952?utm_source=Simplify&ref=Simplify) | 1w ago |
-| 🔥 **Dropbox** | Global Collections Analyst Intern | Remote - Ireland | S27 | [Apply](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) | 1w ago |
 | 🔥 **CrowdStrike** | IT Launch Intern | Austin, TX, Redmond and 3 more | F26 | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046?utm_source=Simplify&ref=Simplify) | 1w ago |
 | 🔥 **Amazon** | ASIC Engineer Intern | Austin, TX, Redmond and 5 more | F26 | [Apply](https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo?utm_source=Simplify&ref=Simplify) | 1w ago |
 | 🔥 **Northrop Grumman** | Hardware Electronics Engineering Intern | Apopka, FL | F26 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Apopka-FL_R10263120?utm_source=Simplify&ref=Simplify) | 1w ago |
@@ -502,7 +503,6 @@ Use this repo to discover and track **tech internships** across software enginee
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
 | 🔥 **Cisco** | Site Reliability Engineer I (Intern) - United States | RTP, North Carolina, US | F26 | [Apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867) | today |
-| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
 | **Rolls-Royce Motorcars** | Digitalization Software Developer Intern | Woodruff, SC | F26 | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
 | **Seagate Technology** | Software Engineer Intern - Edge Engineering, Client Software | Bloomington, MN, Fremont and 8 more | F26 | [Apply](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
 | **Rolls-Royce Motorcars** | Software Engineer Co-op - Data/AI | Greenville, SC | F26 | [Apply](https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
@@ -615,7 +615,6 @@ Use this repo to discover and track **tech internships** across software enginee
 | **ACI Worldwide** | Technology Intern | Norcross, GA | F26 | [Apply](https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/19943?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **Relay** | Software Engineer Intern - Device Team | Raleigh, NC | F26 | [Apply](https://job-boards.greenhouse.io/relaypro/jobs/8180836?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **Amgen** | Software Engineer Intern - Technology & Medical Organizations | Remote in USA | F26 | [Apply](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---Software-Engineer---Amgen-s-Technology---Medical-Organizations--Summer-2027-_R-255719?utm_source=Simplify&ref=Simplify) | 2mo ago |
-| **AeroVironment** | Software Engineer Intern | Germantown, MD, Annapolis Junction and 26 more | F26 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Software-Engineering-Intern_8611?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **Stryker** | Software Engineering Intern - Software Engineering | Fort Lauderdale, FL | F26 | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Fort-Lauderdale-Florida/Summer-2027-Internship---Software-Engineering---Florida_R572629-1?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | 🔥 **MongoDB** | Software Engineer Intern 🔒 | Palo Alto, CA, Seattle and 5 more | F26 | 🔒 Closed | 2mo ago |
 | **Leidos** | Missile Systems Engineer Intern | Huntsville, AL | F26 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00195265) | 2mo ago |
@@ -1021,6 +1020,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| 🔥 **Dropbox** | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | S27 | [Apply](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) | today |
 | **Henry Ford Health** | Product Operations Intern - Government Products | Remote in USA, Troy, MI | F26 | [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436?utm_source=Simplify&ref=Simplify) | today |
 | **Rolls-Royce Motorcars** | Quality Systems Apex Co-op | Spartanburg, SC | F26 | [Apply](https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
 | **Riddell** | AI and Automation Intern | Irving, TX | F26 | [Apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081&utm_source=Simplify&ref=Simplify) | today |
@@ -1028,6 +1028,9 @@ Use this repo to discover and track **tech internships** across software enginee
 | **Rolls-Royce Motorcars** | Production Digitalization Intern - Data / Computer Science | Woodruff, SC | F26 | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
 | **Self-Help Credit Union** | Clean Energy Impact Intern | Durham, NC | F26 | [Apply](https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/NC-Durham-301-W-Main/Clean-Energy-Impact-Intern_R-100595?utm_source=Simplify&ref=Simplify) | today |
 | **Rolls-Royce Motorcars** | E/E Analysis Co-op | Spartanburg, SC | F26 | [Apply](https://jobs.bmwgroup.com/job/Greer-EE-Analysis-Co-op,-Summer-2027-Sout/1463607133/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
+| **PNC Financial Services** | Technology Undergraduate Intern | Cleveland, OH, Birmingham and 9 more | F26 | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1?utm_source=Simplify&ref=Simplify) | today |
+| **Illinois Tool Works** | Software Development Intern | Pennsylvania, Delaware, Washington and 15 more | F26 | [Apply](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781?utm_source=Simplify&ref=Simplify) | today |
+| **TD Synnex** | AI Pioneer Internship | Greenville, SC, Gilbert and 3 more | F26 | [Apply](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324?utm_source=Simplify&ref=Simplify) | today |
 | **WEG** | Product Management Intern 🔒 | Duluth, GA | F26 | 🔒 Closed | today |
 | **WEG** | Application Engineer Intern 🔒 | Duluth, GA | F26 | 🔒 Closed | today |
 | **Labelbox** | Cyber Security Intern (contract)  | Remote, United States | F26 | [Apply](https://job-boards.greenhouse.io/labelbox/jobs/5177341007) | 2d ago |
@@ -1082,7 +1085,6 @@ Use this repo to discover and track **tech internships** across software enginee
 | **Mott MacDonald** | GIS Intern | Charleston, WV | F26 | [Apply](https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 1w ago |
 | **Bristol Myers Squibb** | Data Science Intern - MS/PhD | Boston, MA, Remote in USA and 4 more | F26 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Remote---United-States---US/Data-Science-Intern--MS-PhD--Summer-2027_R1608664?utm_source=Simplify&ref=Simplify) | 1w ago |
 | **T-Mobile** | Summer 2027 RF Deployment Internship | Charlotte, North Carolina | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Charlotte-North-Carolina/Summer-2027-RF-Deployment-Internship_REQ385174) | 1w ago |
-| 🔥 **Dropbox** | Global Collections Analyst Intern | Remote - Ireland | S27 | [Apply](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) | 1w ago |
 | **Hermeus** | Avionics Manufacturing Engineering Intern - Spring 2027 | Atlanta, GA | Sp27 | [Apply](https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246) | 1w ago |
 | **BNSF Railway** | Tech Intern | Remote in USA, Fort Worth, TX | F26 | [Apply](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 1w ago |
 | **AeroVironment** | Software Quality Assurance Engineering Intern | Melbourne, FL | F26 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586?utm_source=Simplify&ref=Simplify) | 1w ago |
