@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 23, 2026 at 08:26 AM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 23, 2026 at 05:48 PM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 237 |
+| 💻 [Software Engineering](#-software-engineering) | 238 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 59 |
 | 📊 [Data Science & Analytics](#-data-science--analytics) | 148 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 36 |
-| 🔹 [Other](#-other) | 728 |
+| 🔹 [Other](#-other) | 729 |
 | 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 122 |
 | 🍑 [Roles Open in GA](#-roles-open-in-ga) | 306 |
-| **Total** | **1208** |
+| **Total** | **1210** |
 
 ---
 
@@ -499,6 +499,7 @@ Use this repo to discover and track **tech internships** across software enginee
 |---------|------|----------|--------|-------|--------|
 | **T-Mobile** | Summer 2027 CyberSecurity Engineer Internship | Atlanta, Georgia | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505) | today |
 | **Amentum** | Software Engineer Intern | Huntsville, AL | F26 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117?utm_source=Simplify&ref=Simplify) | today |
+| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
 | 🔥 **Cisco** | Site Reliability Engineer I (Intern) - United States | RTP, North Carolina, US | F26 | [Apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867) | 1d ago |
 | **Rolls-Royce Motorcars** | Digitalization Software Developer Intern | Woodruff, SC | F26 | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Seagate Technology** | Software Engineer Intern - Edge Engineering, Client Software | Bloomington, MN, Fremont and 8 more | F26 | [Apply](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 1d ago |
@@ -1015,6 +1016,7 @@ Use this repo to discover and track **tech internships** across software enginee
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
 | **CYLNDR Studios** | Junior Developer Intern | Durham, NC, NYC | F26 | [Apply](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153?utm_source=Simplify&ref=Simplify) | today |
+| **Engelhart** | Quantitative Research Intern | Houston, TX | F26 | [Apply](https://job-boards.greenhouse.io/engelhart/jobs/8267059?utm_source=Simplify&ref=Simplify) | today |
 | 🔥 **Dropbox** | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | S27 | [Apply](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) | 1d ago |
 | **Henry Ford Health** | Product Operations Intern - Government Products | Remote in USA, Troy, MI | F26 | [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Rolls-Royce Motorcars** | Quality Systems Apex Co-op | Spartanburg, SC | F26 | [Apply](https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 1d ago |
