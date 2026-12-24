@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 24, 2026 at 12:26 AM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 24, 2026 at 08:36 AM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 234 |
+| 💻 [Software Engineering](#-software-engineering) | 235 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 59 |
 | 📊 [Data Science & Analytics](#-data-science--analytics) | 147 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 34 |
-| 🔹 [Other](#-other) | 724 |
+| 🔹 [Other](#-other) | 725 |
 | 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 122 |
 | 🍑 [Roles Open in GA](#-roles-open-in-ga) | 306 |
-| **Total** | **1198** |
+| **Total** | **1200** |
 
 ---
 
@@ -495,6 +495,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
 | **T-Mobile** | Summer 2027 CyberSecurity Engineer Internship | Atlanta, Georgia | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505) | 1d ago |
 | **Amentum** | Software Engineer Intern | Huntsville, AL | F26 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117?utm_source=Simplify&ref=Simplify) | 1d ago |
 | 🔥 **Cisco** | Site Reliability Engineer I (Intern) - United States | RTP, North Carolina, US | F26 | [Apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867) | 2d ago |
@@ -1006,6 +1007,7 @@ Use this repo to discover and track **tech internships** across software enginee
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
 | 🔥 **General Motors** | 2027 Summer Intern – Manufacturing Industrial Engineer  | Spring Hill, Tennessee, United States of America | F26 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Spring-Hill-Tennessee-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Industrial-Engineer-_JR-202619456) | today |
+| **Shield AI** | X-BAT Engineering Avionics Intern | Dallas, TX | F26 | [Apply](https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application?embed=true&utm_source=Simplify&ref=Simplify) | today |
 | **CYLNDR Studios** | Junior Developer Intern | Durham, NC, NYC | F26 | [Apply](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Engelhart** | Quantitative Research Intern | Houston, TX | F26 | [Apply](https://job-boards.greenhouse.io/engelhart/jobs/8267059?utm_source=Simplify&ref=Simplify) | 1d ago |
 | 🔥 **Dropbox** | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | S27 | [Apply](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) | 2d ago |
