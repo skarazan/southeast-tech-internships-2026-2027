@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 25, 2026 at 08:24 AM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 25, 2026 at 05:43 PM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 234 |
+| 💻 [Software Engineering](#-software-engineering) | 242 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 59 |
-| 📊 [Data Science & Analytics](#-data-science--analytics) | 147 |
-| 🔧 [Hardware Engineering](#-hardware-engineering) | 34 |
-| 🔹 [Other](#-other) | 719 |
-| 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 122 |
+| 📊 [Data Science & Analytics](#-data-science--analytics) | 152 |
+| 🔧 [Hardware Engineering](#-hardware-engineering) | 36 |
+| 🔹 [Other](#-other) | 735 |
+| 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 131 |
 | 🍑 [Roles Open in GA](#-roles-open-in-ga) | 305 |
-| **Total** | **1193** |
+| **Total** | **1224** |
 
 ---
 
@@ -362,6 +362,15 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| 🔥 **Lockheed Martin** | Software Engineer Intern - RMS Core | Orlando, FL | F26 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478761923?utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **IBM** | AI Software Engineer Intern | San Jose, CA, Durham and 4 more | F26 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214&utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **IBM** | Software Developer Intern | Austin, TX, San Jose and 5 more | F26 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497&utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **IBM** | Product Manager Intern | Austin, TX, San Jose and 5 more | F26 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509&utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **Lockheed Martin** | Software Engineer Intern - Space | Huntsville, AL | F26 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477783263?utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **Lockheed Martin** | Electrical Engineer Intern - Electronics, RMS Manufacturing | Orlando, FL | F26 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478561980?utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **IBM** | Hardware and Systems Developer Intern | Austin, TX | F26 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110&utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **IBM** | Power Firmware Developer Intern | Austin, TX, Rochester and 1 more | F26 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788&utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **IBM** | Hardware Developer Intern | Austin, TX | F26 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094&utm_source=Simplify&ref=Simplify) | today |
 | 🔥 **General Motors** | 2027 Summer Intern – Manufacturing Industrial Engineer  | Spring Hill, Tennessee, United States of America | F26 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Spring-Hill-Tennessee-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Industrial-Engineer-_JR-202619456) | 1d ago |
 | 🔥 **Dropbox** | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | S27 | [Apply](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) | 3d ago |
 | 🔥 **Cisco** | Site Reliability Engineer I (Intern) - United States | RTP, North Carolina, US | F26 | [Apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867) | 3d ago |
@@ -494,6 +503,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
+| 🔥 **Lockheed Martin** | Software Engineer Intern - RMS Core | Orlando, FL | F26 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478761923?utm_source=Simplify&ref=Simplify) | today |
+| **Autodesk** | Software Engineer Intern - Time Tracking | Birmingham, UK | F26 | [Apply](https://autodesk.eightfold.ai/careers/job/1443153846546?utm_source=Simplify&ref=Simplify) | today |
+| **Siemens** | Infrastructure & Security Software Engineer Intern - Electronic Board Systems | Remote in USA | F26 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532871?utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **IBM** | AI Software Engineer Intern | San Jose, CA, Durham and 4 more | F26 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214&utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **IBM** | Software Developer Intern | Austin, TX, San Jose and 5 more | F26 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497&utm_source=Simplify&ref=Simplify) | today |
+| **Southern First Bank** | Information Technology Intern | Greenville, SC | F26 | [Apply](https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=d53b46dd-07e8-46c7-99ae-20e7d180d783&utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **Lockheed Martin** | Software Engineer Intern - Space | Huntsville, AL | F26 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477783263?utm_source=Simplify&ref=Simplify) | today |
 | **T-Mobile** | Summer 2027 CyberSecurity Engineer Internship | Atlanta, Georgia | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505) | 2d ago |
 | **Amentum** | Software Engineer Intern | Huntsville, AL | F26 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117?utm_source=Simplify&ref=Simplify) | 2d ago |
 | 🔥 **Cisco** | Site Reliability Engineer I (Intern) - United States | RTP, North Carolina, US | F26 | [Apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867) | 3d ago |
@@ -805,6 +822,11 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **Randa Apparel & Accessories** | Data Analyst Intern | Farmers Branch, TX | F26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1&utm_source=Simplify&ref=Simplify) | today |
+| **Tenet Healthcare** | Data Engineer Intern | Dallas, TX | F26 | [Apply](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291?utm_source=Simplify&ref=Simplify) | today |
+| **Mapei** | Analytics Specialist Intern | Deerfield Beach, FL | F26 | [Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868?utm_source=Simplify&ref=Simplify) | today |
+| **Stellantis** | Planning Student Program Intern - Data Analytics | Auburn Hills, MI, Remote in USA | F26 | [Apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300&utm_source=Simplify&ref=Simplify) | today |
+| **Vanderbilt Mortgage and Finance** | Business Analytics Intern | Maryville, TN | F26 | [Apply](https://claytonhomes.wd1.myworkdayjobs.com/Vanderbilt/job/Maryville-TN/Business-Analytics-Internship_JR136450?utm_source=Simplify&ref=Simplify) | today |
 | **Nissan** | Customer Loyalty Data Analytics Intern | Franklin, TN | F26 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433?utm_source=Simplify&ref=Simplify) | 3d ago |
 | **Insulet** | Product Analytics Intern | Texas, Florida, Remote in UK and 8 more | F26 | [Apply](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171?utm_source=Simplify&ref=Simplify) | 3d ago |
 | **Rolls-Royce Motorcars** | Quality & Data Analytics Co-op | Spartanburg, SC | F26 | [Apply](https://jobs.bmwgroup.com/job/Spartanburg-Quality-&-Data-Analytics-Co-Op-(Summer-2027)-Sout/1463511533/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 3d ago |
@@ -959,6 +981,8 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| 🔥 **Lockheed Martin** | Electrical Engineer Intern - Electronics, RMS Manufacturing | Orlando, FL | F26 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478561980?utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **IBM** | Power Firmware Developer Intern | Austin, TX, Rochester and 1 more | F26 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788&utm_source=Simplify&ref=Simplify) | today |
 | **Baxter International** | Embedded Software Intern - R&D | Raleigh, NC | F26 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1?utm_source=Simplify&ref=Simplify) | 3d ago |
 | 🔥 **Anduril** | 2027 Electrical Engineer Intern | Atlanta, Georgia, United States, Boston, Massachusetts, United States, Broomfield, Colorado, United States and 6 more | S27 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148101007?gh_jid=5148101007) | 6d ago |
 | **Celestica** | Student Intern - Software & Hardware Engineer | Austin, TX | F26 | [Apply](https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 1w ago |
@@ -1003,6 +1027,22 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **New York Life Insurance Company** | IBM i Developer Intern | Tampa, FL | F26 | [Apply](https://newyorklife.eightfold.ai/careers/job/45406361?utm_source=Simplify&ref=Simplify) | today |
+| **BetaNXT** | Product Engineering Intern | Cary, NC | F26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99&utm_source=Simplify&ref=Simplify) | today |
+| **Siemens** | 3D Tech Intern | Huntsville, AL | F26 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532094?utm_source=Simplify&ref=Simplify) | today |
+| **Siemens** | Software Development Intern - Simulation and Test Solutions | Remote in USA | F26 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531928?utm_source=Simplify&ref=Simplify) | today |
+| **Southern First Bank** | Development/Programming Intern | Greenville, SC | F26 | [Apply](https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=8749e045-f524-42bf-8304-317c9a193321&utm_source=Simplify&ref=Simplify) | today |
+| **Stellantis** | Brands Student Program Intern - Jeep | Auburn Hills, MI, Remote in USA | F26 | [Apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500&utm_source=Simplify&ref=Simplify) | today |
+| **Stellantis** | North America Planning Student Program Intern - Feature Planning | Auburn Hills, MI, Remote in USA | F26 | [Apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227188200&utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **IBM** | Product Manager Intern | Austin, TX, San Jose and 5 more | F26 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509&utm_source=Simplify&ref=Simplify) | today |
+| **Boardwalk Pipelines** | Innovation & Product Management Intern | Houston, TX | F26 | [Apply](https://jobs.dayforcehcm.com/en-US/bwp/CANDIDATEPORTAL/jobs/8585?utm_source=Simplify&ref=Simplify) | today |
+| **Oceaneering** | C++ Robotics Algorithm Developer Intern | Austin, TX | F26 | [Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713?utm_source=Simplify&ref=Simplify) | today |
+| **TowneBank** | Summer Intern - Data | Raleigh, NC, Norfolk and 1 more | F26 | [Apply](https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=dd6878a9-f472-4160-a42f-41af81a44be0&utm_source=Simplify&ref=Simplify) | today |
+| **IMG Academy** | Research and Insights Intern - Summer 2027 | Bradenton, FL | S27 | [Apply](https://jobs.dayforcehcm.com/en-US/imgacademy/imgacademycorporatecareers/jobs/10799?utm_source=Simplify&ref=Simplify) | today |
+| **Oceaneering** | C++ Software Intern | Austin, TX, Lafayette and 1 more | F26 | [Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11514?utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **IBM** | Hardware and Systems Developer Intern | Austin, TX | F26 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110&utm_source=Simplify&ref=Simplify) | today |
+| 🔥 **IBM** | Hardware Developer Intern | Austin, TX | F26 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094&utm_source=Simplify&ref=Simplify) | today |
+| **Intuitive Machines** | Flight Software Intern | Houston, TX | F26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=9207519357554_295&requisitionId=9207519357554_295&utm_source=Simplify&ref=Simplify) | today |
 | 🔥 **General Motors** | 2027 Summer Intern – Manufacturing Industrial Engineer  | Spring Hill, Tennessee, United States of America | F26 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Spring-Hill-Tennessee-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Industrial-Engineer-_JR-202619456) | 1d ago |
 | **Shield AI** | X-BAT Engineering Avionics Intern | Dallas, TX | F26 | [Apply](https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application?embed=true&utm_source=Simplify&ref=Simplify) | 1d ago |
 | **CYLNDR Studios** | Junior Developer Intern | Durham, NC, NYC | F26 | [Apply](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153?utm_source=Simplify&ref=Simplify) | 2d ago |

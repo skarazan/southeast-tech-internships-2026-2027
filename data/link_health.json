@@ -13512,6 +13512,18 @@
     "last_checked": "2026-12-25"
   },
   "c05c8a51a1f54c3c66a44b9be3b5d9138fb77e319edbcb53d3644f7de3ebc2c6": {
+    "consecutive_failures": 2,
+    "last_checked": "2026-12-25"
+  },
+  "a5ea8414b6b508bd1c8e6caa58d1511ad7867bfe468180a18a2e309aeb1b59c8": {
+    "consecutive_failures": 1,
+    "last_checked": "2026-12-25"
+  },
+  "5b165794cb2a4a003f2fd2a906bf3a0ed8fbf9d86fb4c0cb5d08e5ec102c8712": {
+    "consecutive_failures": 1,
+    "last_checked": "2026-12-25"
+  },
+  "58727cdfb573ad1594ad0a1e94769180357429d036d591fdbf1c435509e45738": {
     "consecutive_failures": 1,
     "last_checked": "2026-12-25"
   }
