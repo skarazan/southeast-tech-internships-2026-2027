@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 26, 2026 at 12:08 AM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 26, 2026 at 07:45 AM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 239 |
+| 💻 [Software Engineering](#-software-engineering) | 242 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 59 |
-| 📊 [Data Science & Analytics](#-data-science--analytics) | 152 |
+| 📊 [Data Science & Analytics](#-data-science--analytics) | 159 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 36 |
-| 🔹 [Other](#-other) | 731 |
+| 🔹 [Other](#-other) | 743 |
 | 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 131 |
-| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 305 |
-| **Total** | **1217** |
+| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 311 |
+| **Total** | **1239** |
 
 ---
 
@@ -46,6 +46,12 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **Southwire** | Senior Analyst Intern - Quality Data & Systems | Carrollton, GA | F26 | [Apply](https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
+| **CRH** | Data Engineering Intern | Atlanta, GA | F26 | [Apply](https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
+| **Mativ Holdings** | Data Science and Business Analytics Intern | Alpharetta, GA | F26 | [Apply](https://careers.mativ.com/job/Alpharetta-Data-Science-and-Business-Analytics-Intern-GA-30009/1444573400/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
+| **Imerys** | Engineering Intern | Johns Creek, GA | F26 | [Apply](https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Johns-Creek-Georgia-USA/Engineering-Intern_REQ-12379?utm_source=Simplify&ref=Simplify) | today |
+| **Imerys** | Geology Intern | Johns Creek, GA | F26 | [Apply](https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Johns-Creek-Georgia-USA/Geology-Intern_REQ-12358?utm_source=Simplify&ref=Simplify) | today |
+| **Imerys** | Industrial Engineering Intern - Process Data Intelligence | Marble Hill, GA | F26 | [Apply](https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Marble-Hill-Georgia-USA/Industrial-Engineering-Intern_REQ-12361?utm_source=Simplify&ref=Simplify) | today |
 | **T-Mobile** | Summer 2027 CyberSecurity Engineer Internship | Atlanta, Georgia | S27 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505) | 3d ago |
 | **Illinois Tool Works** | Software Development Intern | Pennsylvania, Delaware, Washington and 15 more | F26 | [Apply](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781?utm_source=Simplify&ref=Simplify) | 4d ago |
 | **WEG** | Product Management Intern 🔒 | Duluth, GA | F26 | 🔒 Closed | 4d ago |
@@ -499,6 +505,9 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
+| **ENFOS** | Software Engineer Intern | Durham, NC, Chicago and 1 more | F26 | [Apply](https://job-boards.greenhouse.io/enfos/jobs/4547269009?utm_source=Simplify&ref=Simplify) | today |
+| **Teleflex** | Software Engineer Intern | Morrisville, NC | F26 | [Apply](https://careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
 | 🔥 **Lockheed Martin** | Software Engineer Intern - RMS Core | Orlando, FL | F26 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478761923?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Autodesk** | Software Engineer Intern - Time Tracking | Birmingham, UK | F26 | [Apply](https://autodesk.eightfold.ai/careers/job/1443153846546?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Siemens** | Infrastructure & Security Software Engineer Intern - Electronic Board Systems | Remote in USA | F26 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532871?utm_source=Simplify&ref=Simplify) | 1d ago |
@@ -812,6 +821,13 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **CRH** | Data Engineering Intern | Atlanta, GA | F26 | [Apply](https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
+| **Hubbell** | Marketing Intern - Digital Analytics | Greenville, SC | F26 | [Apply](https://careers.hubbell.com/job/Greenville-2027-Summer-Intern-Marketing-Digital-Analytics-SC-29615/1424513600/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
+| **Mativ Holdings** | Data Science and Business Analytics Intern | Alpharetta, GA | F26 | [Apply](https://careers.mativ.com/job/Alpharetta-Data-Science-and-Business-Analytics-Intern-GA-30009/1444573400/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
+| **Dallas Mavericks** | Business Analytics Intern | Dallas, TX | F26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37&utm_source=Simplify&ref=Simplify) | today |
+| **Selective Insurance** | IT Data Engineering Intern | Charlotte, NC | F26 | [Apply](https://selective.wd504.myworkdayjobs.com/selective_insurance_careers/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029?utm_source=Simplify&ref=Simplify) | today |
+| **Lennar** | Data Engineer Intern - Growth Specialist | Miami, FL | F26 | [Apply](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Future-Builder---Growth-Specialist_R26_0000004516?utm_source=Simplify&ref=Simplify) | today |
+| **Lennar** | Data Engineer Intern | Miami, FL | F26 | [Apply](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Data-Engineering_R26_0000004248?utm_source=Simplify&ref=Simplify) | today |
 | **Randa Apparel & Accessories** | Data Analyst Intern | Farmers Branch, TX | F26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1&utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Tenet Healthcare** | Data Engineer Intern | Dallas, TX | F26 | [Apply](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Mapei** | Analytics Specialist Intern | Deerfield Beach, FL | F26 | [Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868?utm_source=Simplify&ref=Simplify) | 1d ago |
@@ -1016,6 +1032,18 @@ Use this repo to discover and track **tech internships** across software enginee
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
 | **Motorola Solutions** | Software System Technologist Intern (Summer 2027 Internship) | Allen, TX (TX139) | S27 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Software-System-Technologist-Intern--Summer-2027-Internship-_R70511) | today |
+| **Bosch** | Mechanical Design Engineering Intern | Fort Lauderdale, FL | F26 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166047202) | today |
+| **DwyerOmega** | Applied AI Intern | Remote in USA | F26 | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Applied-AI-Intern_JR_1030?utm_source=Simplify&ref=Simplify) | today |
+| **Boats Group** | Product Manager Intern | Miami, FL | F26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66dfbaf1f016dff831d910369&id=8a78859fa2397f4601a25727c75015af&utm_source=Simplify&ref=Simplify) | today |
+| **Southwire** | Senior Analyst Intern - Quality Data & Systems | Carrollton, GA | F26 | [Apply](https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
+| **Chiesi** | Data Governance Intern | Cary, NC | F26 | [Apply](https://careers.chiesi.com/job/Cary,-NC-Intern,-Data-Governance-Summer-2027-NC/1380111957/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
+| **Chiesi** | AI Analyst Intern | Cary, NC | F26 | [Apply](https://careers.chiesi.com/job/Cary,-NC-Intern,-AI-Analyst-Summer-2027-NC/1380114157/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
+| **Chiesi** | Compliance Analyst Intern | Cary, NC | F26 | [Apply](https://careers.chiesi.com/job/Cary,-NC-Intern,-Compliance-Analyst-Summer-2027-NC/1379851857/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
+| **Endeavour** | BIM & VDC AI Automation Intern | Remote in USA | F26 | [Apply](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009?utm_source=Simplify&ref=Simplify) | today |
+| **Imerys** | Engineering Intern | Johns Creek, GA | F26 | [Apply](https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Johns-Creek-Georgia-USA/Engineering-Intern_REQ-12379?utm_source=Simplify&ref=Simplify) | today |
+| **Imerys** | Geology Intern | Johns Creek, GA | F26 | [Apply](https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Johns-Creek-Georgia-USA/Geology-Intern_REQ-12358?utm_source=Simplify&ref=Simplify) | today |
+| **Imerys** | Industrial Engineering Intern - Process Data Intelligence | Marble Hill, GA | F26 | [Apply](https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Marble-Hill-Georgia-USA/Industrial-Engineering-Intern_REQ-12361?utm_source=Simplify&ref=Simplify) | today |
+| **Mazda Toyota Manufacturing USA** | Paint Department Intern | Huntsville, AL | F26 | [Apply](https://mtmus.wd5.myworkdayjobs.com/MTM-Internships/job/Huntsville/Intern--Paint-Department_REQ003403?utm_source=Simplify&ref=Simplify) | today |
 | **New York Life Insurance Company** | IBM i Developer Intern | Tampa, FL | F26 | [Apply](https://newyorklife.eightfold.ai/careers/job/45406361?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **BetaNXT** | Product Engineering Intern | Cary, NC | F26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99&utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Siemens** | 3D Tech Intern | Huntsville, AL | F26 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532094?utm_source=Simplify&ref=Simplify) | 1d ago |
