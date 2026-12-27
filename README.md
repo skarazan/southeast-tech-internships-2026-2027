@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 27, 2026 at 07:58 AM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 27, 2026 at 05:06 PM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 241 |
+| 💻 [Software Engineering](#-software-engineering) | 242 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 58 |
 | 📊 [Data Science & Analytics](#-data-science--analytics) | 159 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 36 |
 | 🔹 [Other](#-other) | 737 |
 | 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 128 |
 | 🍑 [Roles Open in GA](#-roles-open-in-ga) | 309 |
-| **Total** | **1231** |
+| **Total** | **1232** |
 
 ---
 
@@ -500,6 +500,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
 | **ENFOS** | Software Engineer Intern | Durham, NC, Chicago and 1 more | F26 | [Apply](https://job-boards.greenhouse.io/enfos/jobs/4547269009?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Teleflex** | Software Engineer Intern | Morrisville, NC | F26 | [Apply](https://careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Edible Brands** | Software Engineer Intern | Sandy Springs, GA | F26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66&utm_source=Simplify&ref=Simplify) | 1d ago |
