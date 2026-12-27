@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 26, 2026 at 11:54 PM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 27, 2026 at 07:58 AM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 242 |
+| 💻 [Software Engineering](#-software-engineering) | 241 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 58 |
 | 📊 [Data Science & Analytics](#-data-science--analytics) | 159 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 36 |
 | 🔹 [Other](#-other) | 737 |
 | 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 128 |
 | 🍑 [Roles Open in GA](#-roles-open-in-ga) | 309 |
-| **Total** | **1232** |
+| **Total** | **1231** |
 
 ---
 
@@ -364,6 +364,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| 🔥 **Pinterest** | UX Quantitative Research Intern (USA) 🔒 | Remote, US, San Francisco, CA, US, Seattle, WA, US and 1 more | S27 | 🔒 Closed | today |
 | 🔥 **Lockheed Martin** | Software Engineer Intern - RMS Core | Orlando, FL | F26 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478761923?utm_source=Simplify&ref=Simplify) | 2d ago |
 | 🔥 **IBM** | AI Software Engineer Intern | San Jose, CA, Durham and 4 more | F26 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214&utm_source=Simplify&ref=Simplify) | 2d ago |
 | 🔥 **IBM** | Software Developer Intern | Austin, TX, San Jose and 5 more | F26 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497&utm_source=Simplify&ref=Simplify) | 2d ago |
@@ -499,7 +500,6 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
-| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
 | **ENFOS** | Software Engineer Intern | Durham, NC, Chicago and 1 more | F26 | [Apply](https://job-boards.greenhouse.io/enfos/jobs/4547269009?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Teleflex** | Software Engineer Intern | Morrisville, NC | F26 | [Apply](https://careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Edible Brands** | Software Engineer Intern | Sandy Springs, GA | F26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66&utm_source=Simplify&ref=Simplify) | 1d ago |
@@ -1025,6 +1025,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| 🔥 **Pinterest** | UX Quantitative Research Intern (USA) 🔒 | Remote, US, San Francisco, CA, US, Seattle, WA, US and 1 more | S27 | 🔒 Closed | today |
 | **Motorola Solutions** | Software System Technologist Intern (Summer 2027 Internship) | Allen, TX (TX139) | S27 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Software-System-Technologist-Intern--Summer-2027-Internship-_R70511) | 1d ago |
 | **Bosch** | Mechanical Design Engineering Intern | Fort Lauderdale, FL | F26 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166047202) | 1d ago |
 | **DwyerOmega** | Applied AI Intern | Remote in USA | F26 | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Applied-AI-Intern_JR_1030?utm_source=Simplify&ref=Simplify) | 1d ago |
