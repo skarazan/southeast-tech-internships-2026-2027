@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 28, 2026 at 12:20 AM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 28, 2026 at 10:57 AM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 241 |
+| 💻 [Software Engineering](#-software-engineering) | 242 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 58 |
 | 📊 [Data Science & Analytics](#-data-science--analytics) | 159 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 36 |
-| 🔹 [Other](#-other) | 738 |
+| 🔹 [Other](#-other) | 739 |
 | 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 128 |
-| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 310 |
-| **Total** | **1232** |
+| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 311 |
+| **Total** | **1234** |
 
 ---
 
@@ -47,6 +47,7 @@ Use this repo to discover and track **tech internships** across software enginee
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
 | 🔥 **Mastercard** | Associate Consultant Intern (Strategy & Marketing), Summer 2027 – Athens, Greece | Athens, Greece | S27 | [Apply](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Athens-Greece/Associate-Consultant-Intern--Summer-2027---Athens--Greece_R-287694-1) | today |
+| **Applied Technical Services** | Agentic AI Developer Intern | Marietta, GA | F26 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564?utm_source=Simplify&ref=Simplify) | today |
 | **Southwire** | Senior Analyst Intern - Quality Data & Systems | Carrollton, GA | F26 | [Apply](https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 2d ago |
 | **CRH** | Data Engineering Intern | Atlanta, GA | F26 | [Apply](https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 2d ago |
 | **Mativ Holdings** | Data Science and Business Analytics Intern | Alpharetta, GA | F26 | [Apply](https://careers.mativ.com/job/Alpharetta-Data-Science-and-Business-Analytics-Intern-GA-30009/1444573400/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 2d ago |
@@ -501,6 +502,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
 | **ENFOS** | Software Engineer Intern | Durham, NC, Chicago and 1 more | F26 | [Apply](https://job-boards.greenhouse.io/enfos/jobs/4547269009?utm_source=Simplify&ref=Simplify) | 2d ago |
 | **Teleflex** | Software Engineer Intern | Morrisville, NC | F26 | [Apply](https://careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 2d ago |
 | **Edible Brands** | Software Engineer Intern | Sandy Springs, GA | F26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66&utm_source=Simplify&ref=Simplify) | 2d ago |
@@ -1027,6 +1029,7 @@ Use this repo to discover and track **tech internships** across software enginee
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
 | **Applied Materials** | Summer 2027 Supply Chain Buyer Intern- Bachelor's (Austin, TX) | Austin,TX | S27 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Summer-2027-Supply-Chain-Buyer-Intern--Bachelor-s--Austin--TX-_R2627046-1) | today |
+| **Applied Technical Services** | Agentic AI Developer Intern | Marietta, GA | F26 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564?utm_source=Simplify&ref=Simplify) | today |
 | 🔥 **Pinterest** | UX Quantitative Research Intern (USA) 🔒 | Remote, US, San Francisco, CA, US, Seattle, WA, US and 1 more | S27 | 🔒 Closed | 1d ago |
 | **Motorola Solutions** | Software System Technologist Intern (Summer 2027 Internship) | Allen, TX (TX139) | S27 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Software-System-Technologist-Intern--Summer-2027-Internship-_R70511) | 2d ago |
 | **Bosch** | Mechanical Design Engineering Intern | Fort Lauderdale, FL | F26 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166047202) | 2d ago |
