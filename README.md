@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 29, 2026 at 09:51 AM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 29, 2026 at 06:22 PM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 242 |
+| 💻 [Software Engineering](#-software-engineering) | 241 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 59 |
 | 📊 [Data Science & Analytics](#-data-science--analytics) | 161 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 36 |
-| 🔹 [Other](#-other) | 744 |
+| 🔹 [Other](#-other) | 746 |
 | 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 128 |
 | 🍑 [Roles Open in GA](#-roles-open-in-ga) | 316 |
-| **Total** | **1242** |
+| **Total** | **1243** |
 
 ---
 
@@ -507,7 +507,6 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
-| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
 | **ENFOS** | Software Engineer Intern | Durham, NC, Chicago and 1 more | F26 | [Apply](https://job-boards.greenhouse.io/enfos/jobs/4547269009?utm_source=Simplify&ref=Simplify) | 3d ago |
 | **Teleflex** | Software Engineer Intern | Morrisville, NC | F26 | [Apply](https://careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 3d ago |
 | **Edible Brands** | Software Engineer Intern | Sandy Springs, GA | F26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66&utm_source=Simplify&ref=Simplify) | 3d ago |
@@ -1042,6 +1041,8 @@ Use this repo to discover and track **tech internships** across software enginee
 | **S&P Global** | Upstream Intern - Impact | Houston, TX, Washington and 9 more | F26 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Upstream--IMPACT-_333563-1?utm_source=Simplify&ref=Simplify) | today |
 | **S&P Global** | Etss Intern - Impact | London, UK, Houston and 10 more | F26 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---ETSS--IMPACT-_333569?utm_source=Simplify&ref=Simplify) | today |
 | **S&P Global** | Fcrs Intern - Impact | Houston, TX | F26 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---FCRS--IMPACT-_333553?utm_source=Simplify&ref=Simplify) | today |
+| **S&P Global** | Summer Intern - FCRS | US - TX - HOUSTON | F26 | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/Summer-Intern---FCRS_333554-1) | today |
+| **CareSource** | 2027 Summer Internship - Quality and Performance Outcomes | Remote in USA | F26 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177?utm_source=Simplify&ref=Simplify) | today |
 | **Mobius Logic** | Computational Research & Autonomous Systems Intern 🔒 | Remote in USA | F26 | 🔒 Closed | today |
 | **Applied Materials** | Summer 2027 Supply Chain Buyer Intern- Bachelor's (Austin, TX) | Austin,TX | S27 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Summer-2027-Supply-Chain-Buyer-Intern--Bachelor-s--Austin--TX-_R2627046-1) | 1d ago |
 | **Applied Technical Services** | Agentic AI Developer Intern | Marietta, GA | F26 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564?utm_source=Simplify&ref=Simplify) | 1d ago |
