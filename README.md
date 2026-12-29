@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 28, 2026 at 08:43 PM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 29, 2026 at 09:51 AM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 241 |
+| 💻 [Software Engineering](#-software-engineering) | 242 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 59 |
 | 📊 [Data Science & Analytics](#-data-science--analytics) | 161 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 36 |
-| 🔹 [Other](#-other) | 741 |
+| 🔹 [Other](#-other) | 744 |
 | 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 128 |
-| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 312 |
-| **Total** | **1238** |
+| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 316 |
+| **Total** | **1242** |
 
 ---
 
@@ -47,6 +47,10 @@ Use this repo to discover and track **tech internships** across software enginee
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
 | **Herschend** | Insights & Analytics Intern | Peachtree Corners, GA | F26 | [Apply](https://recruiting2.ultipro.com/HER1021HEFE/JobBoard/d687235c-cb19-4675-b75c-7c6a0b525916/OpportunityDetail?opportunityId=92c9c5cb-8d64-4ac7-8595-b8c89fa14312&utm_source=Simplify&ref=Simplify) | today |
+| **Cologix** | Data Center AI and Software Development Intern | Columbus, OH | F26 | [Apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply?utm_source=Simplify&ref=Simplify) | today |
+| **Archer Daniels Midland** | Audit Data Analytics Intern | Decatur, IL | F26 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907&utm_source=Simplify&ref=Simplify) | today |
+| **Archer Daniels Midland** | Power BI & Database Management Intern | Decatur, IL | F26 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238&utm_source=Simplify&ref=Simplify) | today |
+| **Cologix** | Business Intelligence & Data Analytics Intern | Ashburn, VA, Columbus and 3 more | F26 | [Apply](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply?utm_source=Simplify&ref=Simplify) | today |
 | 🔥 **Mastercard** | Associate Consultant Intern (Strategy & Marketing), Summer 2027 – Athens, Greece | Athens, Greece | S27 | [Apply](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Athens-Greece/Associate-Consultant-Intern--Summer-2027---Athens--Greece_R-287694-1) | 1d ago |
 | **Applied Technical Services** | Agentic AI Developer Intern | Marietta, GA | F26 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Southwire** | Senior Analyst Intern - Quality Data & Systems | Carrollton, GA | F26 | [Apply](https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 3d ago |
@@ -503,6 +507,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
 | **ENFOS** | Software Engineer Intern | Durham, NC, Chicago and 1 more | F26 | [Apply](https://job-boards.greenhouse.io/enfos/jobs/4547269009?utm_source=Simplify&ref=Simplify) | 3d ago |
 | **Teleflex** | Software Engineer Intern | Morrisville, NC | F26 | [Apply](https://careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 3d ago |
 | **Edible Brands** | Software Engineer Intern | Sandy Springs, GA | F26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66&utm_source=Simplify&ref=Simplify) | 3d ago |
@@ -1032,8 +1037,12 @@ Use this repo to discover and track **tech internships** across software enginee
 |---------|------|----------|--------|-------|--------|
 | 🔥 **Dropbox** | Global Marketing Campaigns Intern (Summer 2027) | Remote - US: All locations | Sp27 | [Apply](https://jobs.dropbox.com/listing/8509807?gh_jid=8509807) | today |
 | **Ingersoll Rand** | AI SAP Center of Excellence Intern | Davidson, NC | F26 | [Apply](https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors&utm_source=Simplify&ref=Simplify) | today |
-| **Mobius Logic** | Computational Research & Autonomous Systems Intern | Remote in USA | F26 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845?utm_source=Simplify&ref=Simplify) | today |
 | **CareSource** | 2027 Summer Internship - IT Encounter modernization and Automation | Remote in USA | F26 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786?utm_source=Simplify&ref=Simplify) | today |
+| **United States Steel** | IT / Software Intern | Fairfield, AL | F26 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474&utm_source=Simplify&ref=Simplify) | today |
+| **S&P Global** | Upstream Intern - Impact | Houston, TX, Washington and 9 more | F26 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Upstream--IMPACT-_333563-1?utm_source=Simplify&ref=Simplify) | today |
+| **S&P Global** | Etss Intern - Impact | London, UK, Houston and 10 more | F26 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---ETSS--IMPACT-_333569?utm_source=Simplify&ref=Simplify) | today |
+| **S&P Global** | Fcrs Intern - Impact | Houston, TX | F26 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---FCRS--IMPACT-_333553?utm_source=Simplify&ref=Simplify) | today |
+| **Mobius Logic** | Computational Research & Autonomous Systems Intern 🔒 | Remote in USA | F26 | 🔒 Closed | today |
 | **Applied Materials** | Summer 2027 Supply Chain Buyer Intern- Bachelor's (Austin, TX) | Austin,TX | S27 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Summer-2027-Supply-Chain-Buyer-Intern--Bachelor-s--Austin--TX-_R2627046-1) | 1d ago |
 | **Applied Technical Services** | Agentic AI Developer Intern | Marietta, GA | F26 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564?utm_source=Simplify&ref=Simplify) | 1d ago |
 | 🔥 **Pinterest** | UX Quantitative Research Intern (USA) 🔒 | Remote, US, San Francisco, CA, US, Seattle, WA, US and 1 more | S27 | 🔒 Closed | 2d ago |
