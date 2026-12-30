@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: December 30, 2026 at 12:34 AM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: December 30, 2026 at 08:58 AM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 234 |
+| 💻 [Software Engineering](#-software-engineering) | 233 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 58 |
-| 📊 [Data Science & Analytics](#-data-science--analytics) | 157 |
-| 🔧 [Hardware Engineering](#-hardware-engineering) | 36 |
-| 🔹 [Other](#-other) | 729 |
-| 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 120 |
-| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 299 |
-| **Total** | **1214** |
+| 📊 [Data Science & Analytics](#-data-science--analytics) | 158 |
+| 🔧 [Hardware Engineering](#-hardware-engineering) | 35 |
+| 🔹 [Other](#-other) | 728 |
+| 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 121 |
+| 🍑 [Roles Open in GA](#-roles-open-in-ga) | 298 |
+| **Total** | **1212** |
 
 ---
 
@@ -50,7 +50,8 @@ Use this repo to discover and track **tech internships** across software enginee
 | **Hermeus** | Structures/Mechanical Engineering Intern - Fall 2027 | Atlanta, GA | fall_2027 | [Apply](https://jobs.lever.co/hermeus/60b5d40a-1065-4bd2-8c72-6b2fb69d4761) | today |
 | **Hermeus** | Mission Systems Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/9229aa88-f54d-4ecd-85ee-b31f53b4207d) | today |
 | **Hermeus** | Flight Operations & Airworthiness Engineering Intern - Fall 2027 | Atlanta, GA | fall_2027 | [Apply](https://jobs.lever.co/hermeus/944918b0-17ca-46ec-9413-5acd7086addf) | today |
-| **Hermeus** | Avionics Manufacturing Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246) | today |
+| **Hermeus** | Manufacturing Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/1bdf3754-5649-4a50-913e-b05140cb004f) | today |
+| 🔥 **Home Depot** | 2027 Summer Internship - Data Science & Analytics | STORE SUPPORT CENTER, ATLANTA - 9090 | F26 | [Apply](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968) | today |
 | **Herschend** | Insights & Analytics Intern | Peachtree Corners, GA | F26 | [Apply](https://recruiting2.ultipro.com/HER1021HEFE/JobBoard/d687235c-cb19-4675-b75c-7c6a0b525916/OpportunityDetail?opportunityId=92c9c5cb-8d64-4ac7-8595-b8c89fa14312&utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Cologix** | Data Center AI and Software Development Intern | Columbus, OH | F26 | [Apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Archer Daniels Midland** | Audit Data Analytics Intern | Decatur, IL | F26 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907&utm_source=Simplify&ref=Simplify) | 1d ago |
@@ -145,10 +146,10 @@ Use this repo to discover and track **tech internships** across software enginee
 | **T-Mobile** | Data Engineer Intern | Frisco, TX, Atlanta and 1 more | F26 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Data-Engineering-Internship_REQ380754?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **T-Mobile** | Data Engineering Intern | Frisco, TX, Atlanta and 1 more | F26 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Data-Engineering-Internship_REQ380755?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **Invesco** | Digital Product Management Intern | Atlanta, GA | F26 | [Apply](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Digital-Product-Management_R-15876-1?utm_source=Simplify&ref=Simplify) | 1mo ago |
-| **Hermeus** | Avionics Electrical Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/b7babdb5-64ee-49ad-a193-918d6a31c462) | 1mo ago |
 | **Vizient** | Pharmacy Aggregation Intern | Washington, DC, Centennial and 12 more | F26 | [Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Pharmacy-Aggregation_35995R-1?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **Novelis** | Automotive Engineering Co-op | Kennesaw, GA | F26 | [Apply](https://careers-novelis.icims.com/jobs/53836/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **The Federal Reserve System** | Knowledge and Information Management Intern | Atlanta, GA | F26 | [Apply](https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Atlanta-GA/XMLNAME-2027-Summer-Internship---Knowledge-and-Information-Management-Intern_R-0000033908?utm_source=Simplify&ref=Simplify) | 1mo ago |
+| **Hermeus** | Avionics Electrical Engineering Intern - Summer 2027 🔒 | Atlanta, GA | S27 | 🔒 Closed | 1mo ago |
 | **Highmark Health** | AI Services and Platforms Software Engineer Intern | New Mexico, Washington, Kansas and 49 more | F26 | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-AI-Services-and-Platforms-Software-Engineer-Graduate-Intern_J288322?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **Trimble** | Software Engineer Intern | Dayton, OH, Knoxville and 13 more | F26 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineering-Intern_R57676?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **Highmark Health** | Healthcare Analytics Data Science Graduate Intern | New Mexico, Washington, Kansas and 49 more | F26 | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Healthcare-Analytics-Data-Science-Graduate-Intern_J288345?utm_source=Simplify&ref=Simplify) | 1mo ago |
@@ -186,7 +187,7 @@ Use this repo to discover and track **tech internships** across software enginee
 | **Ernst & Young** | Vector Capitalization Intern - Multiple Teams | Houston, TX, Dallas and 3 more | F26 | [Apply](https://eyglobal.yello.co/jobs/LBmQQDFgzrEW53QwXVMXLw?job_board_id=c1riT--B2O-KySgYWsZO1Q&utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **QTS** | Sustainability Intern | Duluth, GA | F26 | [Apply](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/Duluth-GA/Summer-2027-Internship--Sustainability_R2026-1900?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **Ernst & Young** | Summer Associate Intern - Corporate Finance - Quantitative Finance and Economics | SF, LA, San Jose and 8 more | F26 | [Apply](https://eyglobal.yello.co/jobs/KBPFL_z8cg9IBGsgb2xYYA?job_board_id=c1riT--B2O-KySgYWsZO1Q&utm_source=Simplify&ref=Simplify) | 2mo ago |
-| **Hermeus** | Build Reliability Engineering Intern - Spring 2027 | Atlanta, GA | Sp27 | [Apply](https://jobs.lever.co/hermeus/ee3a4109-b6e7-4ed5-8981-a483b3936e5a) | 2mo ago |
+| **Hermeus** | Build Reliability Engineering Intern - Spring 2027 🔒 | Atlanta, GA | Sp27 | 🔒 Closed | 2mo ago |
 | **PrizePicks** | Machine Learning Engineering Internship - Spring 2027 | Atlanta, Georgia, United States | Sp27 | [Apply](http://prizepicks.com/position?gh_jid=8038883003) | 2mo ago |
 | **Highmark Health** | Evaluation Analytics Graduate Intern | New Mexico, Washington, Kansas and 49 more | F26 | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Evaluation-Analytics-Graduate-Intern_J288013?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **Rogue Fitness** | AI Engineer Intern | Columbus, OH | F26 | [Apply](https://roguefitness.wd1.myworkdayjobs.com/RogueFitness_External_Careers/job/Columbus-Ohio/AI-Engineer-Intern_R-103005?utm_source=Simplify&ref=Simplify) | 2mo ago |
@@ -352,6 +353,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| 🔥 **Home Depot** | 2027 Summer Internship - Data Science & Analytics | STORE SUPPORT CENTER, ATLANTA - 9090 | F26 | [Apply](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968) | today |
 | 🔥 **Dropbox** | Global Marketing Campaigns Intern (Summer 2027) | Remote - US: All locations | Sp27 | [Apply](https://jobs.dropbox.com/listing/8509807?gh_jid=8509807) | 1d ago |
 | 🔥 **Pinterest** | UX Quantitative Research Intern (USA) 🔒 | Remote, US, San Francisco, CA, US, Seattle, WA, US and 1 more | S27 | 🔒 Closed | 3d ago |
 | 🔥 **Lockheed Martin** | Software Engineer Intern - RMS Core | Orlando, FL | F26 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478761923?utm_source=Simplify&ref=Simplify) | 5d ago |
@@ -481,7 +483,6 @@ Use this repo to discover and track **tech internships** across software enginee
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
 | **Hermeus** | Mission Systems Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/9229aa88-f54d-4ecd-85ee-b31f53b4207d) | today |
-| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
 | **ENFOS** | Software Engineer Intern | Durham, NC, Chicago and 1 more | F26 | [Apply](https://job-boards.greenhouse.io/enfos/jobs/4547269009?utm_source=Simplify&ref=Simplify) | 4d ago |
 | **Teleflex** | Software Engineer Intern | Morrisville, NC | F26 | [Apply](https://careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 4d ago |
 | **Edible Brands** | Software Engineer Intern | Sandy Springs, GA | F26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66&utm_source=Simplify&ref=Simplify) | 4d ago |
@@ -787,6 +788,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| 🔥 **Home Depot** | 2027 Summer Internship - Data Science & Analytics | STORE SUPPORT CENTER, ATLANTA - 9090 | F26 | [Apply](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968) | today |
 | **Herschend** | Insights & Analytics Intern | Peachtree Corners, GA | F26 | [Apply](https://recruiting2.ultipro.com/HER1021HEFE/JobBoard/d687235c-cb19-4675-b75c-7c6a0b525916/OpportunityDetail?opportunityId=92c9c5cb-8d64-4ac7-8595-b8c89fa14312&utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Keurig Dr Pepper** | Quality Data Analytics Intern - Quality Data Analytics, Research & Development | Frisco, TX | F26 | [Apply](https://kdrp.eightfold.ai/careers/job/1305714951841?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **CRH** | Data Engineering Intern | Atlanta, GA | F26 | [Apply](https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 4d ago |
@@ -970,7 +972,7 @@ Use this repo to discover and track **tech internships** across software enginee
 | **Renesas Electronics** | Firmware Engineer Intern | Austin, TX | F26 | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000162784555?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **Southern States, LLC** | Electrical Engineer Intern | Hampton, GA | F26 | [Apply](https://southernstatesllc.applytojob.com/apply/NL0wxVo8tr/Summer-2027-Electrical-Engineering-Intern-SATD1?utm_source=Simplify&ref=Simplify) | 1mo ago |
 | **CesiumAstro** | Electrical Engineering Intern - FPGA | Melbourne, FL | F26 | [Apply](https://jobs.lever.co/CesiumAstro/fc86b32c-9320-4da0-80ae-18f02bc37316/apply?utm_source=Simplify&ref=Simplify) | 1mo ago |
-| **Hermeus** | Avionics Electrical Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/b7babdb5-64ee-49ad-a193-918d6a31c462) | 1mo ago |
+| **Hermeus** | Avionics Electrical Engineering Intern - Summer 2027 🔒 | Atlanta, GA | S27 | 🔒 Closed | 1mo ago |
 | **Schneider Electric** | Electronics Hardware Engineer Co-op | Raleigh, NC, Cedar Rapids and 1 more | F26 | [Apply](https://se.jibeapply.com/jobs/136319?icims=1&utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **Fab2** | Electrical Engineer Intern | SF, Austin, TX | F26 | [Apply](https://jobs.ashbyhq.com/fab2/aec19ef8-2257-4295-abc2-87afd05224ae/application?embed=true&utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **ADT** | Hardware Engineering & Connected Devices Intern | Boca Raton, FL | F26 | [Apply](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022475?utm_source=Simplify&ref=Simplify) | 2mo ago |
@@ -999,7 +1001,7 @@ Use this repo to discover and track **tech internships** across software enginee
 | **Hermeus** | Subsystem Test Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/643fd7b7-9015-43a1-aa2b-a54f117b403c) | today |
 | **Hermeus** | Structures/Mechanical Engineering Intern - Fall 2027 | Atlanta, GA | fall_2027 | [Apply](https://jobs.lever.co/hermeus/60b5d40a-1065-4bd2-8c72-6b2fb69d4761) | today |
 | **Hermeus** | Flight Operations & Airworthiness Engineering Intern - Fall 2027 | Atlanta, GA | fall_2027 | [Apply](https://jobs.lever.co/hermeus/944918b0-17ca-46ec-9413-5acd7086addf) | today |
-| **Hermeus** | Avionics Manufacturing Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246) | today |
+| **Hermeus** | Manufacturing Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/1bdf3754-5649-4a50-913e-b05140cb004f) | today |
 | 🔥 **Dropbox** | Global Marketing Campaigns Intern (Summer 2027) | Remote - US: All locations | Sp27 | [Apply](https://jobs.dropbox.com/listing/8509807?gh_jid=8509807) | 1d ago |
 | **Ingersoll Rand** | AI SAP Center of Excellence Intern | Davidson, NC | F26 | [Apply](https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 1d ago |
 | **CareSource** | 2027 Summer Internship - IT Encounter modernization and Automation | Remote in USA | F26 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786?utm_source=Simplify&ref=Simplify) | 1d ago |
@@ -1350,11 +1352,11 @@ Use this repo to discover and track **tech internships** across software enginee
 | **onsemi** | Integrated Circuit Design Engineer Intern | Allen, TX | F26 | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506546?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **GlobalFoundries** | Circuit Design Intern | Austin, TX | F26 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Circuit-Design-Intern--Master-s-or-PhD--Summer-2027-_JR-2604363?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **RTX** | Mission Analyst Intern | McKinney, TX | F26 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Mission-Analyst-Intern---Summer-2027--Onsite-_01883059?utm_source=Simplify&ref=Simplify) | 2mo ago |
-| **Hermeus** | Build Reliability Engineering Intern - Spring 2027 | Atlanta, GA | Sp27 | [Apply](https://jobs.lever.co/hermeus/ee3a4109-b6e7-4ed5-8981-a483b3936e5a) | 2mo ago |
 | **Zillow** | Software Development Engineer Intern | Seattle, WA, Remote in USA | F26 | [Apply](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Software-Development-Engineer---Intern_P751630?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **ABB** | Power BI Intern | Cary, NC | F26 | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/Power-BI-Intern--Summer-2027_JR00047437?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **Sony** | Research Intern – Self-evolving Multimodal Foundation Models | Remote - Virginia | F26 | [Apply](https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/Remote---Virginia/Research-Intern---Self-evolving-Multimodal-Foundation-Models_JR-119804) | 2mo ago |
 | **Continental** | Intern - Purchasing Operations, Year-Round | Fort Mill, SC | F26 | [Apply](https://jobs.smartrecruiters.com/Continental/744000157217569) | 2mo ago |
+| **Hermeus** | Build Reliability Engineering Intern - Spring 2027 🔒 | Atlanta, GA | Sp27 | 🔒 Closed | 2mo ago |
 | **Ryan** | Application Engineering Intern | Plano, TX | F26 | [Apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Summer-2027-Intern--Application-Engineering_R0020808-2?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **Toyota** | Data Science Intern | Plano, TX | F26 | [Apply](https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/XMLNAME-2027-TFS-Data-Science-Internship_10338545-1?utm_source=Simplify&ref=Simplify) | 2mo ago |
 | **RTX** | Electrical Test Engineer Intern | Largo, FL | F26 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-FL-LARGO-382SS--7887-Bryan-Dairy-Rd--BLDG-100/Electrical-Test-Engineering-Intern--Summer-2027-_01881562?utm_source=Simplify&ref=Simplify) | 2mo ago |
