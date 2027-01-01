@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: January 01, 2027 at 09:47 AM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: January 01, 2027 at 06:29 PM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 220 |
+| 💻 [Software Engineering](#-software-engineering) | 221 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 54 |
 | 📊 [Data Science & Analytics](#-data-science--analytics) | 151 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 35 |
-| 🔹 [Other](#-other) | 708 |
+| 🔹 [Other](#-other) | 706 |
 | 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 115 |
 | 🍑 [Roles Open in GA](#-roles-open-in-ga) | 284 |
-| **Total** | **1168** |
+| **Total** | **1167** |
 
 ---
 
@@ -46,7 +46,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
-| **Hermeus** | Manufacturing Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/1bdf3754-5649-4a50-913e-b05140cb004f) | today |
+| **Hermeus** | Avionics Manufacturing Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246) | today |
 | **Johnson & Johnson** | Athens Manufacturing, Summer 2027 Co-Op | Athens, Georgia, United States of America | S27 | [Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Athens-Georgia-United-States-of-America/Athens-Manufacturing--Summer-2027-Co-Op_R-117783) | 1d ago |
 | **Hermeus** | Software Engineering Intern (HIL) - Spring/Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b) | 1d ago |
 | **Hermeus** | Subsystem Test Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/643fd7b7-9015-43a1-aa2b-a54f117b403c) | 2d ago |
@@ -462,6 +462,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
+| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
 | **Hermeus** | Software Engineering Intern (HIL) - Spring/Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b) | 1d ago |
 | **Hermeus** | Mission Systems Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/9229aa88-f54d-4ecd-85ee-b31f53b4207d) | 2d ago |
 | **United Airlines** | Digital Technology Intern | Houston, TX, Chicago and 1 more | F26 | [Apply](https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602?utm_source=Simplify&ref=Simplify) | 2d ago |
@@ -954,12 +955,12 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
-| **Hermeus** | Manufacturing Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/1bdf3754-5649-4a50-913e-b05140cb004f) | today |
 | **ASTM International** | Product Management Intern | Remote in USA | F26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1&utm_source=Simplify&ref=Simplify) | today |
+| **Hermeus** | Avionics Manufacturing Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246) | today |
 | **Johnson & Johnson** | Athens Manufacturing, Summer 2027 Co-Op | Athens, Georgia, United States of America | S27 | [Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Athens-Georgia-United-States-of-America/Athens-Manufacturing--Summer-2027-Co-Op_R-117783) | 1d ago |
 | **Synopsys** | Technical-Engineering Intern | Morrisville, NC | F26 | [Apply](https://synopsys.avature.net/careers/JobDetail/20046?utm_source=Simplify&ref=Simplify) | 1d ago |
-| **Samsung Research America** | Summer Intern - AI Wireless Research | Plano, TX | F26 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002?utm_source=Simplify&ref=Simplify) | 1d ago |
-| **Samsung Research America** | Information-Theoretic Foundations of On-Device Intelligence Intern | Plano, TX | F26 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002?utm_source=Simplify&ref=Simplify) | 1d ago |
+| **Samsung Research America** | Summer Intern - AI Wireless Research 🔒 | Plano, TX | F26 | 🔒 Closed | 1d ago |
+| **Samsung Research America** | Information-Theoretic Foundations of On-Device Intelligence Intern 🔒 | Plano, TX | F26 | 🔒 Closed | 1d ago |
 | **Hermeus** | Subsystem Test Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/643fd7b7-9015-43a1-aa2b-a54f117b403c) | 2d ago |
 | **Hermeus** | Structures/Mechanical Engineering Intern - Fall 2027 | Atlanta, GA | fall_2027 | [Apply](https://jobs.lever.co/hermeus/60b5d40a-1065-4bd2-8c72-6b2fb69d4761) | 2d ago |
 | **Hermeus** | Flight Operations & Airworthiness Engineering Intern - Fall 2027 | Atlanta, GA | fall_2027 | [Apply](https://jobs.lever.co/hermeus/944918b0-17ca-46ec-9413-5acd7086addf) | 2d ago |
