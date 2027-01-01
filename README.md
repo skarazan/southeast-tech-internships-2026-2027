@@ -1,6 +1,6 @@
 # Atlanta Tech Internships 🚀
 
-> 🤖 **Auto-updated every 6 hours** | Last updated: January 01, 2027 at 12:56 AM EST
+> 🤖 **Auto-updated every 6 hours** | Last updated: January 01, 2027 at 09:47 AM EST
 >
 > Catered to Georgia / Southeast ⭐ Leave a star on the repo if you enjoy this project :)
 >
@@ -16,14 +16,14 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Category | Open Roles |
 |----------|-----------|
-| 💻 [Software Engineering](#-software-engineering) | 221 |
+| 💻 [Software Engineering](#-software-engineering) | 220 |
 | 🤖 [ML / AI / Data Science](#-ml--ai--data-science) | 54 |
 | 📊 [Data Science & Analytics](#-data-science--analytics) | 151 |
 | 🔧 [Hardware Engineering](#-hardware-engineering) | 35 |
 | 🔹 [Other](#-other) | 708 |
 | 🔥 [Big Tech in the Southeast](#-big-tech-in-the-southeast) | 115 |
 | 🍑 [Roles Open in GA](#-roles-open-in-ga) | 284 |
-| **Total** | **1169** |
+| **Total** | **1168** |
 
 ---
 
@@ -46,7 +46,7 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
-| **Hermeus** | Avionics Manufacturing Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246) | today |
+| **Hermeus** | Manufacturing Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/1bdf3754-5649-4a50-913e-b05140cb004f) | today |
 | **Johnson & Johnson** | Athens Manufacturing, Summer 2027 Co-Op | Athens, Georgia, United States of America | S27 | [Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Athens-Georgia-United-States-of-America/Athens-Manufacturing--Summer-2027-Co-Op_R-117783) | 1d ago |
 | **Hermeus** | Software Engineering Intern (HIL) - Spring/Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b) | 1d ago |
 | **Hermeus** | Subsystem Test Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/643fd7b7-9015-43a1-aa2b-a54f117b403c) | 2d ago |
@@ -462,7 +462,6 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
-| **AT&T** | Cybersecurity Internship | Charlotte, North Carolina | F26 | [Apply](https://www.att.jobs/job/charlotte/cybersecurity-internship/117/104009113568) | today |
 | **Hermeus** | Software Engineering Intern (HIL) - Spring/Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b) | 1d ago |
 | **Hermeus** | Mission Systems Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/9229aa88-f54d-4ecd-85ee-b31f53b4207d) | 2d ago |
 | **United Airlines** | Digital Technology Intern | Houston, TX, Chicago and 1 more | F26 | [Apply](https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602?utm_source=Simplify&ref=Simplify) | 2d ago |
@@ -955,7 +954,8 @@ Use this repo to discover and track **tech internships** across software enginee
 
 | Company | Role | Location | Season | Apply | Posted |
 |---------|------|----------|--------|-------|--------|
-| **Hermeus** | Avionics Manufacturing Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246) | today |
+| **Hermeus** | Manufacturing Engineering Intern - Summer 2027 | Atlanta, GA | S27 | [Apply](https://jobs.lever.co/hermeus/1bdf3754-5649-4a50-913e-b05140cb004f) | today |
+| **ASTM International** | Product Management Intern | Remote in USA | F26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1&utm_source=Simplify&ref=Simplify) | today |
 | **Johnson & Johnson** | Athens Manufacturing, Summer 2027 Co-Op | Athens, Georgia, United States of America | S27 | [Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Athens-Georgia-United-States-of-America/Athens-Manufacturing--Summer-2027-Co-Op_R-117783) | 1d ago |
 | **Synopsys** | Technical-Engineering Intern | Morrisville, NC | F26 | [Apply](https://synopsys.avature.net/careers/JobDetail/20046?utm_source=Simplify&ref=Simplify) | 1d ago |
 | **Samsung Research America** | Summer Intern - AI Wireless Research | Plano, TX | F26 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002?utm_source=Simplify&ref=Simplify) | 1d ago |
@@ -1013,7 +1013,6 @@ Use this repo to discover and track **tech internships** across software enginee
 | 🔥 **Dropbox** | Global Collections Analyst Intern (Summer 2027) | Remote - Ireland | S27 | [Apply](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) | 1w ago |
 | **Henry Ford Health** | Product Operations Intern - Government Products | Remote in USA, Troy, MI | F26 | [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436?utm_source=Simplify&ref=Simplify) | 1w ago |
 | **Rolls-Royce Motorcars** | Quality Systems Apex Co-op | Spartanburg, SC | F26 | [Apply](https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 1w ago |
-| **Riddell** | AI and Automation Intern | Irving, TX | F26 | [Apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081&utm_source=Simplify&ref=Simplify) | 1w ago |
 | **Rolls-Royce Motorcars** | IT Innovation & Research Intern - Summer 2027 | Greenville, SC | S27 | [Apply](https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-(Summer-2027)-Sout/1463127333/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 1w ago |
 | **Rolls-Royce Motorcars** | Production Digitalization Intern - Data / Computer Science | Woodruff, SC | F26 | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors&utm_source=Simplify&ref=Simplify) | 1w ago |
 | **Self-Help Credit Union** | Clean Energy Impact Intern | Durham, NC | F26 | [Apply](https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/NC-Durham-301-W-Main/Clean-Energy-Impact-Intern_R-100595?utm_source=Simplify&ref=Simplify) | 1w ago |
@@ -1021,6 +1020,7 @@ Use this repo to discover and track **tech internships** across software enginee
 | **PNC Financial Services** | Technology Undergraduate Intern | Cleveland, OH, Birmingham and 9 more | F26 | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1?utm_source=Simplify&ref=Simplify) | 1w ago |
 | **Illinois Tool Works** | Software Development Intern | Pennsylvania, Delaware, Washington and 15 more | F26 | [Apply](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781?utm_source=Simplify&ref=Simplify) | 1w ago |
 | **TD Synnex** | AI Pioneer Internship | Greenville, SC, Gilbert and 3 more | F26 | [Apply](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324?utm_source=Simplify&ref=Simplify) | 1w ago |
+| **Riddell** | AI and Automation Intern 🔒 | Irving, TX | F26 | 🔒 Closed | 1w ago |
 | **Labelbox** | Cyber Security Intern (contract)  | Remote, United States | F26 | [Apply](https://job-boards.greenhouse.io/labelbox/jobs/5177341007) | 1w ago |
 | **Leidos** | Technical Intern | 6314 Remote, Teleworker US | F26 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Technical-Intern_R-00198247) | 1w ago |
 | **Leidos** | Migration Project Management Intern | 6314 Remote, Teleworker US | F26 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Migration-Project-Management-Intern_R-00198786) | 1w ago |
